@@ -1,0 +1,1048 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-stylesheet href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" type="text/css"?><svg
+   id="graph-15158"
+   width="100%"
+   class="flowchart"
+   style="overflow: hidden; max-width: 100%; touch-action: none; user-select: none; background-color: rgb(2, 8, 23);"
+   role="graphics-document document"
+   aria-roledescription="flowchart-v2"
+   height="100%"
+   version="1.1"
+   sodipodi:docname="signatures.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <sodipodi:namedview
+     id="namedview57"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1" />
+  <defs
+     id="defs1">
+    <filter
+       id="graph-15158-drop-shadow"
+       height="130%"
+       width="130%">
+      <feDropShadow
+         dx="4"
+         dy="4"
+         stdDeviation="0"
+         flood-opacity="0.06"
+         flood-color="#FFFFFF" />
+    </filter>
+  </defs>
+  <defs
+     id="defs2">
+    <filter
+       id="graph-15158-drop-shadow-small"
+       height="150%"
+       width="150%">
+      <feDropShadow
+         dx="2"
+         dy="2"
+         stdDeviation="0"
+         flood-opacity="0.06"
+         flood-color="#FFFFFF" />
+    </filter>
+  </defs>
+  <g
+     id="viewport-20260421205458153"
+     class="svg-pan-zoom_viewport"
+     transform="matrix(1.2470265626907349,0,0,1.2470265626907349,436.5513916015625,38.16862487792969)"
+     style="transform: matrix(1.24703, 0, 0, 1.24703, 436.551, 38.1686);">
+    <style
+       id="style2">#graph-15158{font-family:&quot;Recursive Variable&quot;,arial,sans-serif;font-size:14px;fill:#ccc;}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#graph-15158 .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#graph-15158 .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#graph-15158 .error-icon{fill:hsl(20, 1.5873015873%, 12.3529411765%);}#graph-15158 .error-text{fill:rgb(222.9999999999, 223.6666666666, 223.9999999999);stroke:rgb(222.9999999999, 223.6666666666, 223.9999999999);}#graph-15158 .edge-thickness-normal{stroke-width:2px;}#graph-15158 .edge-thickness-thick{stroke-width:3.5px;}#graph-15158 .edge-pattern-solid{stroke-dasharray:0;}#graph-15158 .edge-thickness-invisible{stroke-width:0;fill:none;}#graph-15158 .edge-pattern-dashed{stroke-dasharray:3;}#graph-15158 .edge-pattern-dotted{stroke-dasharray:2;}#graph-15158 .marker{fill:#cccccc;stroke:#cccccc;}#graph-15158 .marker.cross{stroke:#cccccc;}#graph-15158 svg{font-family:&quot;Recursive Variable&quot;,arial,sans-serif;font-size:14px;}#graph-15158 p{margin:0;}#graph-15158 .label{font-family:&quot;Recursive Variable&quot;,arial,sans-serif;color:#e0dfdf;}#graph-15158 .cluster-label text{fill:rgb(222.9999999999, 223.6666666666, 223.9999999999);}#graph-15158 .cluster-label span{color:rgb(222.9999999999, 223.6666666666, 223.9999999999);}#graph-15158 .cluster-label span p{background-color:transparent;}#graph-15158 .label text,#graph-15158 span{fill:#e0dfdf;color:#e0dfdf;}#graph-15158 .node rect,#graph-15158 .node circle,#graph-15158 .node ellipse,#graph-15158 .node polygon,#graph-15158 .node path{fill:#111113;stroke:#FFFFFF;stroke-width:2px;}#graph-15158 .rough-node .label text,#graph-15158 .node .label text,#graph-15158 .image-shape .label,#graph-15158 .icon-shape .label{text-anchor:middle;}#graph-15158 .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#graph-15158 .rough-node .label,#graph-15158 .node .label,#graph-15158 .image-shape .label,#graph-15158 .icon-shape .label{text-align:center;}#graph-15158 .node.clickable{cursor:pointer;}#graph-15158 .root .anchor path{fill:#cccccc!important;stroke-width:0;stroke:#cccccc;}#graph-15158 .arrowheadPath{fill:#cccccc;}#graph-15158 .edgePath .path{stroke:#cccccc;stroke-width:2px;}#graph-15158 .flowchart-link{stroke:#cccccc;fill:none;}#graph-15158 .edgeLabel{background-color:hsl(180, 1.5873015873%, 28.3529411765%);text-align:center;}#graph-15158 .edgeLabel p{background-color:hsl(180, 1.5873015873%, 28.3529411765%);}#graph-15158 .edgeLabel rect{opacity:0.5;background-color:hsl(180, 1.5873015873%, 28.3529411765%);fill:hsl(180, 1.5873015873%, 28.3529411765%);}#graph-15158 .labelBkg{background-color:rgba(71.1523809525, 73.4476190477, 73.4476190477, 0.5);}#graph-15158 .cluster rect{fill:#1E1A2E;stroke:#BDBCCC;stroke-width:1px;}#graph-15158 .cluster text{fill:rgb(222.9999999999, 223.6666666666, 223.9999999999);}#graph-15158 .cluster span{color:rgb(222.9999999999, 223.6666666666, 223.9999999999);}#graph-15158 div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:&quot;Recursive Variable&quot;,arial,sans-serif;font-size:12px;background:hsl(20, 1.5873015873%, 12.3529411765%);border:1px solid rgba(255, 255, 255, 0.25);border-radius:2px;pointer-events:none;z-index:100;}#graph-15158 .flowchartTitleText{text-anchor:middle;font-size:18px;fill:#ccc;}#graph-15158 rect.text{fill:none;stroke-width:0;}#graph-15158 .icon-shape,#graph-15158 .image-shape{background-color:hsl(180, 1.5873015873%, 28.3529411765%);text-align:center;}#graph-15158 .icon-shape p,#graph-15158 .image-shape p{background-color:hsl(180, 1.5873015873%, 28.3529411765%);padding:2px;}#graph-15158 .icon-shape .label rect,#graph-15158 .image-shape .label rect{opacity:0.5;background-color:hsl(180, 1.5873015873%, 28.3529411765%);fill:hsl(180, 1.5873015873%, 28.3529411765%);}#graph-15158 .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#graph-15158 .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#graph-15158 .node .neo-node{stroke:#FFFFFF;}#graph-15158 [data-look=&quot;neo&quot;].node rect,#graph-15158 [data-look=&quot;neo&quot;].cluster rect,#graph-15158 [data-look=&quot;neo&quot;].node polygon{stroke:#FFFFFF;filter:url(#graph-15158-drop-shadow);}#graph-15158 [data-look=&quot;neo&quot;].node path{stroke:#FFFFFF;stroke-width:2px;}#graph-15158 [data-look=&quot;neo&quot;].node .outer-path{filter:url(#graph-15158-drop-shadow);}#graph-15158 [data-look=&quot;neo&quot;].node .neo-line path{stroke:#FFFFFF;filter:none;}#graph-15158 [data-look=&quot;neo&quot;].node circle{stroke:#FFFFFF;filter:url(#graph-15158-drop-shadow);}#graph-15158 [data-look=&quot;neo&quot;].node circle .state-start{fill:#000000;}#graph-15158 [data-look=&quot;neo&quot;].icon-shape .icon{fill:#FFFFFF;filter:url(#graph-15158-drop-shadow);}#graph-15158 [data-look=&quot;neo&quot;].icon-shape .icon-neo path{stroke:#FFFFFF;filter:url(#graph-15158-drop-shadow);}#graph-15158 :root{--mermaid-font-family:&quot;trebuchet ms&quot;,verdana,arial,sans-serif;}</style>
+    <g
+       id="g57"
+       transform="translate(25.005133,-22.55365)">
+      <marker
+         id="graph-15158_flowchart-v2-pointEnd"
+         class="marker flowchart-v2"
+         viewBox="0 0 10 10"
+         refX="5"
+         refY="5"
+         markerUnits="userSpaceOnUse"
+         markerWidth="8"
+         markerHeight="8"
+         orient="auto">
+        <path
+           d="M 0,0 10,5 0,10 Z"
+           class="arrowMarkerPath"
+           style="stroke-width:1px;stroke-dasharray:1px, 0px"
+           id="path2" />
+      </marker>
+      <marker
+         id="graph-15158_flowchart-v2-pointStart"
+         class="marker flowchart-v2"
+         viewBox="0 0 10 10"
+         refX="4.5"
+         refY="5"
+         markerUnits="userSpaceOnUse"
+         markerWidth="8"
+         markerHeight="8"
+         orient="auto">
+        <path
+           d="m 0,5 10,5 V 0 Z"
+           class="arrowMarkerPath"
+           style="stroke-width:1px;stroke-dasharray:1px, 0px"
+           id="path3" />
+      </marker>
+      <marker
+         id="graph-15158_flowchart-v2-pointEnd-margin"
+         class="marker flowchart-v2"
+         viewBox="0 0 11.5 14"
+         refX="11.5"
+         refY="7"
+         markerUnits="userSpaceOnUse"
+         markerWidth="10.5"
+         markerHeight="14"
+         orient="auto">
+        <path
+           d="M 0,0 11.5,7 0,14 Z"
+           class="arrowMarkerPath"
+           style="stroke-width:0px;stroke-dasharray:1px, 0px"
+           id="path4" />
+      </marker>
+      <marker
+         id="graph-15158_flowchart-v2-pointStart-margin"
+         class="marker flowchart-v2"
+         viewBox="0 0 11.5 14"
+         refX="1"
+         refY="7"
+         markerUnits="userSpaceOnUse"
+         markerWidth="11.5"
+         markerHeight="14"
+         orient="auto">
+        <polygon
+           points="11.5,14 11.5,0 0,7 "
+           class="arrowMarkerPath"
+           style="stroke-width:0px;stroke-dasharray:1px, 0px"
+           id="polygon4" />
+      </marker>
+      <marker
+         id="graph-15158_flowchart-v2-circleEnd"
+         class="marker flowchart-v2"
+         viewBox="0 0 10 10"
+         refX="11"
+         refY="5"
+         markerUnits="userSpaceOnUse"
+         markerWidth="11"
+         markerHeight="11"
+         orient="auto">
+        <circle
+           cx="5"
+           cy="5"
+           r="5"
+           class="arrowMarkerPath"
+           style="stroke-width:1px;stroke-dasharray:1px, 0px"
+           id="circle4" />
+      </marker>
+      <marker
+         id="graph-15158_flowchart-v2-circleStart"
+         class="marker flowchart-v2"
+         viewBox="0 0 10 10"
+         refX="-1"
+         refY="5"
+         markerUnits="userSpaceOnUse"
+         markerWidth="11"
+         markerHeight="11"
+         orient="auto">
+        <circle
+           cx="5"
+           cy="5"
+           r="5"
+           class="arrowMarkerPath"
+           style="stroke-width:1px;stroke-dasharray:1px, 0px"
+           id="circle5" />
+      </marker>
+      <marker
+         id="graph-15158_flowchart-v2-circleEnd-margin"
+         class="marker flowchart-v2"
+         viewBox="0 0 10 10"
+         refY="5"
+         refX="12.25"
+         markerUnits="userSpaceOnUse"
+         markerWidth="14"
+         markerHeight="14"
+         orient="auto">
+        <circle
+           cx="5"
+           cy="5"
+           r="5"
+           class="arrowMarkerPath"
+           style="stroke-width:0px;stroke-dasharray:1px, 0px"
+           id="circle6" />
+      </marker>
+      <marker
+         id="graph-15158_flowchart-v2-circleStart-margin"
+         class="marker flowchart-v2"
+         viewBox="0 0 10 10"
+         refX="-2"
+         refY="5"
+         markerUnits="userSpaceOnUse"
+         markerWidth="14"
+         markerHeight="14"
+         orient="auto">
+        <circle
+           cx="5"
+           cy="5"
+           r="5"
+           class="arrowMarkerPath"
+           style="stroke-width:0px;stroke-dasharray:1px, 0px"
+           id="circle7" />
+      </marker>
+      <marker
+         id="graph-15158_flowchart-v2-crossEnd"
+         class="marker cross flowchart-v2"
+         viewBox="0 0 11 11"
+         refX="12"
+         refY="5.1999998"
+         markerUnits="userSpaceOnUse"
+         markerWidth="11"
+         markerHeight="11"
+         orient="auto">
+        <path
+           d="m 1,1 9,9 m 0,-9 -9,9"
+           class="arrowMarkerPath"
+           style="stroke-width:2px;stroke-dasharray:1px, 0px"
+           id="path7" />
+      </marker>
+      <marker
+         id="graph-15158_flowchart-v2-crossStart"
+         class="marker cross flowchart-v2"
+         viewBox="0 0 11 11"
+         refX="-1"
+         refY="5.1999998"
+         markerUnits="userSpaceOnUse"
+         markerWidth="11"
+         markerHeight="11"
+         orient="auto">
+        <path
+           d="m 1,1 9,9 m 0,-9 -9,9"
+           class="arrowMarkerPath"
+           style="stroke-width:2px;stroke-dasharray:1px, 0px"
+           id="path8" />
+      </marker>
+      <marker
+         id="graph-15158_flowchart-v2-crossEnd-margin"
+         class="marker cross flowchart-v2"
+         viewBox="0 0 15 15"
+         refX="17.700001"
+         refY="7.5"
+         markerUnits="userSpaceOnUse"
+         markerWidth="12"
+         markerHeight="12"
+         orient="auto">
+        <path
+           d="M 1,1 14,14 M 1,14 14,1"
+           class="arrowMarkerPath"
+           style="stroke-width:2.5px"
+           id="path9" />
+      </marker>
+      <marker
+         id="graph-15158_flowchart-v2-crossStart-margin"
+         class="marker cross flowchart-v2"
+         viewBox="0 0 15 15"
+         refX="-3.5"
+         refY="7.5"
+         markerUnits="userSpaceOnUse"
+         markerWidth="12"
+         markerHeight="12"
+         orient="auto">
+        <path
+           d="M 1,1 14,14 M 1,14 14,1"
+           class="arrowMarkerPath"
+           style="stroke-width:2.5px;stroke-dasharray:1px, 0px"
+           id="path10" />
+      </marker>
+      <g
+         class="root"
+         id="g56">
+        <g
+           class="clusters"
+           id="g10" />
+        <g
+           class="edgePaths"
+           id="g11">
+          <path
+             d="m 215.58,59 -6.265,4.167 c -6.266,4.166 -18.797,12.5 -25.062,20.833 -6.265,8.333 -6.265,16.667 -6.265,25 0,8.333 0,16.667 0,24.333 0,7.667 0,14.667 0,18.167 v 3.5"
+             id="graph-15158-L_File_I0_0"
+             class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link"
+             data-edge="true"
+             data-et="edge"
+             data-id="L_File_I0_0"
+             data-points="W3sieCI6MjE1LjU4MDMyNDgzMzkzNjAzLCJ5Ijo1OX0seyJ4IjoxNzcuOTg3NTAzMDUxNzU3OCwieSI6ODR9LHsieCI6MTc3Ljk4NzUwMzA1MTc1NzgsInkiOjEwOX0seyJ4IjoxNzcuOTg3NTAzMDUxNzU3OCwieSI6MTM0fSx7IngiOjE3Ny45ODc1MDMwNTE3NTc4LCJ5IjoxNTl9XQ=="
+             data-look="classic"
+             marker-end="url(#graph-15158_flowchart-v2-pointEnd)" />
+          <path
+             d="m 139.643,210 -6.266,4.167 c -6.265,4.166 -18.796,12.5 -25.062,20.166 C 102.05,242 102.05,249 102.05,252.5 v 3.5"
+             id="graph-15158-L_I0_I1_0"
+             class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link"
+             data-edge="true"
+             data-et="edge"
+             data-id="L_I0_I1_0"
+             data-points="W3sieCI6MTM5LjY0MjgyNDgzMzkzNjAzLCJ5IjoyMTB9LHsieCI6MTAyLjA1MDAwMzA1MTc1NzgxLCJ5IjoyMzV9LHsieCI6MTAyLjA1MDAwMzA1MTc1NzgxLCJ5IjoyNjB9XQ=="
+             data-look="classic"
+             marker-end="url(#graph-15158_flowchart-v2-pointEnd)" />
+          <path
+             d="m 93.099,311 -2.077,5.917 c -2.077,5.916 -6.231,17.75 -8.308,34.683 -2.076,16.933 -2.076,38.967 -2.076,59.25 0,20.283 0,38.817 11.444,53.183 11.445,14.366 34.334,24.564 45.779,29.664 l 11.445,5.099"
+             id="graph-15158-L_I1_SA_0"
+             class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link"
+             data-edge="true"
+             data-et="edge"
+             data-id="L_I1_SA_0"
+             data-points="W3sieCI6OTMuMDk4ODc2NjQwNDQ0OSwieSI6MzExfSx7IngiOjgwLjYzNzUwNDU3NzYzNjcyLCJ5IjozNDYuNX0seyJ4Ijo4MC42Mzc1MDQ1Nzc2MzY3MiwieSI6NDEyLjU5OTk5ODQ3NDEyMTF9LHsieCI6ODAuNjM3NTA0NTc3NjM2NzIsInkiOjQ2OC4xOTk5OTY5NDgyNDIyfSx7IngiOjE1Mi45NTk2MzU0OTU1MTk2NSwieSI6NTAwLjQyNDIwNTI0NjkxOTc3fV0="
+             data-look="classic"
+             marker-end="url(#graph-15158_flowchart-v2-pointEnd)" />
+          <path
+             d="m 169.524,529.7 -2.158,4.083 c -2.158,4.084 -6.475,12.25 -8.633,19.834 -2.158,7.583 -2.158,14.583 -2.158,18.083 v 3.5"
+             id="graph-15158-L_SA_I2_0"
+             class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link"
+             data-edge="true"
+             data-et="edge"
+             data-id="L_SA_I2_0"
+             data-points="W3sieCI6MTY5LjUyNDEzMTU5NzQ3NDU2LCJ5Ijo1MjkuNjk5OTk2OTQ4MjQyMn0seyJ4IjoxNTYuNTc1MDA0NTc3NjM2NzIsInkiOjU1NC4xOTk5OTY5NDgyNDIyfSx7IngiOjE1Ni41NzUwMDQ1Nzc2MzY3MiwieSI6NTc5LjE5OTk5Njk0ODI0MjJ9XQ=="
+             data-look="classic"
+             marker-end="url(#graph-15158_flowchart-v2-pointEnd)" />
+          <path
+             d="m 138.553,630.2 -4.182,5.917 c -4.182,5.916 -12.545,17.75 -16.727,28.916 -4.181,11.167 -4.181,21.667 -4.181,26.917 v 5.25"
+             id="graph-15158-L_I2_I3_0"
+             class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link"
+             data-edge="true"
+             data-et="edge"
+             data-id="L_I2_I3_0"
+             data-points="W3sieCI6MTM4LjU1MjU2NDc3NzMxMTcyLCJ5Ijo2MzAuMTk5OTk2OTQ4MjQyMn0seyJ4IjoxMTMuNDYyNTAxNTI1ODc4OSwieSI6NjY1LjY5OTk5Njk0ODI0MjJ9LHsieCI6MTEzLjQ2MjUwMTUyNTg3ODksInkiOjcwMS4xOTk5OTY5NDgyNDIyfV0="
+             data-look="classic"
+             marker-end="url(#graph-15158_flowchart-v2-pointEnd)" />
+          <path
+             d="m 104.511,752.2 -2.077,5.917 c -2.076,5.916 -6.23,17.75 -8.307,34.683 -2.077,16.933 -2.077,38.967 -2.077,59.25 0,20.283 0,38.817 6.653,52.543 6.653,13.726 19.959,22.644 26.612,27.103 l 6.653,4.46"
+             id="graph-15158-L_I3_SB_0"
+             class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link"
+             data-edge="true"
+             data-et="edge"
+             data-id="L_I3_SB_0"
+             data-points="W3sieCI6MTA0LjUxMTM3NTExNDU2NiwieSI6NzUyLjE5OTk5Njk0ODI0MjJ9LHsieCI6OTIuMDUwMDAzMDUxNzU3ODEsInkiOjc4Ny42OTk5OTY5NDgyNDIyfSx7IngiOjkyLjA1MDAwMzA1MTc1NzgxLCJ5Ijo4NTMuNzk5OTk1NDIyMzYzM30seyJ4Ijo5Mi4wNTAwMDMwNTE3NTc4MSwieSI6OTA5LjM5OTk5Mzg5NjQ4NDR9LHsieCI6MTM1LjI5MDY1NTI2MjQxNjU4LCJ5Ijo5MzguMzgyNzIxNTQ2MTg4fV0="
+             data-look="classic"
+             marker-end="url(#graph-15158_flowchart-v2-pointEnd)" />
+          <path
+             d="m 287.038,443.2 v 4.167 c 0,4.166 0,12.5 -13.102,21.943 -13.102,9.444 -39.305,19.999 -52.407,25.276 l -13.101,5.277"
+             id="graph-15158-L_HA_SA_0"
+             class="edge-thickness-normal edge-pattern-dotted edge-thickness-normal edge-pattern-solid flowchart-link"
+             data-edge="true"
+             data-et="edge"
+             data-id="L_HA_SA_0"
+             data-points="W3sieCI6Mjg3LjAzNzUwNjEwMzUxNTYsInkiOjQ0My4xOTk5OTY5NDgyNDIyfSx7IngiOjI4Ny4wMzc1MDYxMDM1MTU2LCJ5Ijo0NjguMTk5OTk2OTQ4MjQyMn0seyJ4IjoyMDQuNzE3MjYyMzI4MjI5OTYsInkiOjUwMS4zNTcyMjE5MTU0NjIyfV0="
+             data-look="classic"
+             marker-end="url(#graph-15158_flowchart-v2-pointEnd)" />
+          <path
+             d="m 287.038,884.4 v 4.167 c 0,4.166 0,12.5 -16.559,22.231 -16.559,9.731 -49.676,20.86 -66.234,26.424 l -16.559,5.564"
+             id="graph-15158-L_HB_SB_0"
+             class="edge-thickness-normal edge-pattern-dotted edge-thickness-normal edge-pattern-solid flowchart-link"
+             data-edge="true"
+             data-et="edge"
+             data-id="L_HB_SB_0"
+             data-points="W3sieCI6Mjg3LjAzNzUwNjEwMzUxNTYsInkiOjg4NC4zOTk5OTM4OTY0ODQ0fSx7IngiOjI4Ny4wMzc1MDYxMDM1MTU2LCJ5Ijo5MDkuMzk5OTkzODk2NDg0NH0seyJ4IjoxODMuODk0Mzc5MDE5MzA1MjYsInkiOjk0NC4wNjA0MTg2MzUzNjYyfV0="
+             data-look="classic"
+             marker-end="url(#graph-15158_flowchart-v2-pointEnd)" />
+          <path
+             d="m 303.082,59 8.032,4.167 c 8.032,4.166 24.097,12.5 32.129,20.833 8.032,8.333 8.032,16.667 8.032,25 0,8.333 0,16.667 0,29.25 0,12.583 0,29.417 0,46.25 0,16.833 0,33.667 0,50.5 0,16.833 0,33.667 0,52.25 0,18.583 0,38.917 -6.687,55.965 -6.688,17.047 -20.062,30.81 -26.749,37.691 l -6.688,6.881"
+             id="graph-15158-L_File_HA_0"
+             class="edge-thickness-normal edge-pattern-dotted edge-thickness-normal edge-pattern-solid flowchart-link"
+             data-edge="true"
+             data-et="edge"
+             data-id="L_File_HA_0"
+             data-points="W3sieCI6MzAzLjA4MTkzMjk3NDMzMzgsInkiOjU5fSx7IngiOjM1MS4yNzUwMDE1MjU4Nzg5LCJ5Ijo4NH0seyJ4IjozNTEuMjc1MDAxNTI1ODc4OSwieSI6MTA5fSx7IngiOjM1MS4yNzUwMDE1MjU4Nzg5LCJ5IjoxMzR9LHsieCI6MzUxLjI3NTAwMTUyNTg3ODksInkiOjE4NC41fSx7IngiOjM1MS4yNzUwMDE1MjU4Nzg5LCJ5IjoyMzV9LHsieCI6MzUxLjI3NTAwMTUyNTg3ODksInkiOjI4NS41fSx7IngiOjM1MS4yNzUwMDE1MjU4Nzg5LCJ5IjozNDYuNX0seyJ4IjozMDguMzYzNTk5MTI5NTE4MywieSI6MzkwLjY1NTU3NjMzODU4NzZ9XQ=="
+             data-look="classic"
+             marker-end="url(#graph-15158_flowchart-v2-pointEnd)" />
+          <path
+             d="m 216.332,210 6.266,4.167 c 6.265,4.166 18.796,12.5 25.062,25.083 6.265,12.583 6.265,29.417 6.265,48 0,18.583 0,38.917 2.936,54.944 2.936,16.028 8.808,27.749 11.744,33.61 l 2.936,5.861"
+             id="graph-15158-L_I0_HA_0"
+             class="edge-thickness-normal edge-pattern-dotted edge-thickness-normal edge-pattern-solid flowchart-link"
+             data-edge="true"
+             data-et="edge"
+             data-id="L_I0_HA_0"
+             data-points="W3sieCI6MjE2LjMzMjE4MTI2OTU3OTYsInkiOjIxMH0seyJ4IjoyNTMuOTI1MDAzMDUxNzU3OCwieSI6MjM1fSx7IngiOjI1My45MjUwMDMwNTE3NTc4LCJ5IjoyODUuNX0seyJ4IjoyNTMuOTI1MDAzMDUxNzU3OCwieSI6MzQ2LjV9LHsieCI6MjczLjMzMjA3ODE2NzA4MDE3LCJ5IjozODUuMjQwODgzODc0MTMxMDR9XQ=="
+             data-look="classic"
+             marker-end="url(#graph-15158_flowchart-v2-pointEnd)" />
+          <path
+             d="m 124.843,311 5.289,5.917 c 5.288,5.916 15.866,17.75 37.754,32.077 21.888,14.327 55.088,31.147 71.687,39.558 l 16.6,8.41"
+             id="graph-15158-L_I1_HA_0"
+             class="edge-thickness-normal edge-pattern-dotted edge-thickness-normal edge-pattern-solid flowchart-link"
+             data-edge="true"
+             data-et="edge"
+             data-id="L_I1_HA_0"
+             data-points="W3sieCI6MTI0Ljg0MzI0MTM5NDU0MzI2LCJ5IjozMTF9LHsieCI6MTU2LjU3NTAwNDU3NzYzNjcyLCJ5IjozNDYuNX0seyJ4IjoyNTkuNzQxMTI4MTcwNjA4MTQsInkiOjM5OC43NzAwNDMzNjM1NjE1fV0="
+             data-look="classic"
+             marker-end="url(#graph-15158_flowchart-v2-pointEnd)" />
+          <path
+             d="m 206.575,518.67 24.117,5.921 c 24.116,5.922 72.35,17.766 96.466,32.104 24.117,14.338 24.117,31.172 24.117,49.755 0,18.583 0,38.917 0,59.25 0,20.333 0,40.667 0,61 0,20.333 0,40.667 -6.687,57.715 -6.688,17.047 -20.062,30.81 -26.749,37.691 l -6.688,6.881"
+             id="graph-15158-L_SA_HB_0"
+             class="edge-thickness-normal edge-pattern-dotted edge-thickness-normal edge-pattern-solid flowchart-link"
+             data-edge="true"
+             data-et="edge"
+             data-id="L_SA_HB_0"
+             data-points="W3sieCI6MjA2LjU3NTAyMzYwNzgyMzksInkiOjUxOC42Njk3MDU2Mzc4MjMyfSx7IngiOjM1MS4yNzUwMDE1MjU4Nzg5LCJ5Ijo1NTQuMTk5OTk2OTQ4MjQyMn0seyJ4IjozNTEuMjc1MDAxNTI1ODc4OSwieSI6NjA0LjY5OTk5Njk0ODI0MjJ9LHsieCI6MzUxLjI3NTAwMTUyNTg3ODksInkiOjY2NS42OTk5OTY5NDgyNDIyfSx7IngiOjM1MS4yNzUwMDE1MjU4Nzg5LCJ5Ijo3MjYuNjk5OTk2OTQ4MjQyMn0seyJ4IjozNTEuMjc1MDAxNTI1ODc4OSwieSI6Nzg3LjY5OTk5Njk0ODI0MjJ9LHsieCI6MzA4LjM2MzU5OTEyOTUxODMsInkiOjgzMS44NTU1NzMyODY4Mjk4fV0="
+             data-look="classic"
+             marker-end="url(#graph-15158_flowchart-v2-pointEnd)" />
+          <path
+             d="m 202.041,630.2 10.55,5.917 c 10.549,5.916 31.648,17.75 42.197,33.833 10.55,16.083 10.55,36.417 10.55,56.75 0,20.333 0,40.667 1.817,56.371 1.818,15.704 5.454,26.78 7.272,32.317 l 1.818,5.538"
+             id="graph-15158-L_I2_HB_0"
+             class="edge-thickness-normal edge-pattern-dotted edge-thickness-normal edge-pattern-solid flowchart-link"
+             data-edge="true"
+             data-et="edge"
+             data-id="L_I2_HB_0"
+             data-points="W3sieCI6MjAyLjA0MTI5NDI4NTUwODQ2LCJ5Ijo2MzAuMTk5OTk2OTQ4MjQyMn0seyJ4IjoyNjUuMzM3NTAxNTI1ODc4OSwieSI6NjY1LjY5OTk5Njk0ODI0MjJ9LHsieCI6MjY1LjMzNzUwMTUyNTg3ODksInkiOjcyNi42OTk5OTY5NDgyNDIyfSx7IngiOjI2NS4zMzc1MDE1MjU4Nzg5LCJ5Ijo3ODcuNjk5OTk2OTQ4MjQyMn0seyJ4IjoyNzcuNDkyOTg2NzQ1MTUzLCJ5Ijo4MjQuNzI2NjA0NTQ5NzEwNH1d"
+             data-look="classic"
+             marker-end="url(#graph-15158_flowchart-v2-pointEnd)" />
+          <path
+             d="m 136.256,752.2 5.288,5.917 c 5.289,5.916 15.866,17.75 35.955,31.884 20.088,14.134 49.688,30.569 64.488,38.786 l 14.8,8.217"
+             id="graph-15158-L_I3_HB_0"
+             class="edge-thickness-normal edge-pattern-dotted edge-thickness-normal edge-pattern-solid flowchart-link"
+             data-edge="true"
+             data-et="edge"
+             data-id="L_I3_HB_0"
+             data-points="W3sieCI6MTM2LjI1NTczOTg2ODY2NDM2LCJ5Ijo3NTIuMTk5OTk2OTQ4MjQyMn0seyJ4IjoxNjcuOTg3NTAzMDUxNzU3OCwieSI6Nzg3LjY5OTk5Njk0ODI0MjJ9LHsieCI6MjYwLjI4NDU4NTMxMzkwMDY2LCJ5Ijo4MzguOTQ2MDAxNDg2Njk3Mn1d"
+             data-look="classic"
+             marker-end="url(#graph-15158_flowchart-v2-pointEnd)" />
+        </g>
+        <g
+           class="edgeLabels"
+           id="g40">
+          <g
+             class="edgeLabel"
+             id="g13">
+            <g
+               class="label"
+               data-id="L_File_I0_0"
+               id="g12">
+              <foreignObject
+                 width="0"
+                 height="0">
+                <xhtml:div
+                   style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;"
+                   class="labelBkg">
+                  <xhtml:span
+                     class="edgeLabel" />
+                </xhtml:div>
+              </foreignObject>
+            </g>
+          </g>
+          <g
+             class="edgeLabel"
+             id="g15">
+            <g
+               class="label"
+               data-id="L_I0_I1_0"
+               id="g14">
+              <foreignObject
+                 width="0"
+                 height="0">
+                <xhtml:div
+                   style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;"
+                   class="labelBkg">
+                  <xhtml:span
+                     class="edgeLabel" />
+                </xhtml:div>
+              </foreignObject>
+            </g>
+          </g>
+          <g
+             class="edgeLabel"
+             id="g17">
+            <g
+               class="label"
+               data-id="L_I1_SA_0"
+               id="g16">
+              <foreignObject
+                 width="0"
+                 height="0">
+                <xhtml:div
+                   style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;"
+                   class="labelBkg">
+                  <xhtml:span
+                     class="edgeLabel" />
+                </xhtml:div>
+              </foreignObject>
+            </g>
+          </g>
+          <g
+             class="edgeLabel"
+             id="g19">
+            <g
+               class="label"
+               data-id="L_SA_I2_0"
+               id="g18">
+              <foreignObject
+                 width="0"
+                 height="0">
+                <xhtml:div
+                   style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;"
+                   class="labelBkg">
+                  <xhtml:span
+                     class="edgeLabel" />
+                </xhtml:div>
+              </foreignObject>
+            </g>
+          </g>
+          <g
+             class="edgeLabel"
+             id="g21">
+            <g
+               class="label"
+               data-id="L_I2_I3_0"
+               id="g20">
+              <foreignObject
+                 width="0"
+                 height="0">
+                <xhtml:div
+                   style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;"
+                   class="labelBkg">
+                  <xhtml:span
+                     class="edgeLabel" />
+                </xhtml:div>
+              </foreignObject>
+            </g>
+          </g>
+          <g
+             class="edgeLabel"
+             id="g23">
+            <g
+               class="label"
+               data-id="L_I3_SB_0"
+               id="g22">
+              <foreignObject
+                 width="0"
+                 height="0">
+                <xhtml:div
+                   style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;"
+                   class="labelBkg">
+                  <xhtml:span
+                     class="edgeLabel" />
+                </xhtml:div>
+              </foreignObject>
+            </g>
+          </g>
+          <g
+             class="edgeLabel"
+             id="g25">
+            <g
+               class="label"
+               data-id="L_HA_SA_0"
+               id="g24">
+              <foreignObject
+                 width="0"
+                 height="0">
+                <xhtml:div
+                   style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;"
+                   class="labelBkg">
+                  <xhtml:span
+                     class="edgeLabel" />
+                </xhtml:div>
+              </foreignObject>
+            </g>
+          </g>
+          <g
+             class="edgeLabel"
+             id="g27">
+            <g
+               class="label"
+               data-id="L_HB_SB_0"
+               id="g26">
+              <foreignObject
+                 width="0"
+                 height="0">
+                <xhtml:div
+                   style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;"
+                   class="labelBkg">
+                  <xhtml:span
+                     class="edgeLabel" />
+                </xhtml:div>
+              </foreignObject>
+            </g>
+          </g>
+          <g
+             class="edgeLabel"
+             transform="translate(351.275,184.5)"
+             id="g29">
+            <g
+               class="label"
+               data-id="L_File_HA_0"
+               transform="translate(-22.824997,-10.5)"
+               id="g28">
+              <foreignObject
+                 width="45.649993896484375"
+                 height="21">
+                <xhtml:div
+                   style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;"
+                   class="labelBkg">
+                  <xhtml:span
+                     class="edgeLabel">
+                    <xhtml:p>rolling</xhtml:p>
+                  </xhtml:span>
+                </xhtml:div>
+              </foreignObject>
+            </g>
+          </g>
+          <g
+             class="edgeLabel"
+             transform="translate(253.925,285.5)"
+             id="g31">
+            <g
+               class="label"
+               data-id="L_I0_HA_0"
+               transform="translate(-22.824997,-10.5)"
+               id="g30">
+              <foreignObject
+                 width="45.649993896484375"
+                 height="21">
+                <xhtml:div
+                   style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;"
+                   class="labelBkg">
+                  <xhtml:span
+                     class="edgeLabel">
+                    <xhtml:p>rolling</xhtml:p>
+                  </xhtml:span>
+                </xhtml:div>
+              </foreignObject>
+            </g>
+          </g>
+          <g
+             class="edgeLabel"
+             transform="translate(186.92102,361.87508)"
+             id="g33">
+            <g
+               class="label"
+               data-id="L_I1_HA_0"
+               transform="translate(-22.824997,-10.5)"
+               id="g32">
+              <foreignObject
+                 width="45.649993896484375"
+                 height="21">
+                <xhtml:div
+                   style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;"
+                   class="labelBkg">
+                  <xhtml:span
+                     class="edgeLabel">
+                    <xhtml:p>rolling</xhtml:p>
+                  </xhtml:span>
+                </xhtml:div>
+              </foreignObject>
+            </g>
+          </g>
+          <g
+             class="edgeLabel"
+             transform="translate(351.275,665.7)"
+             id="g35">
+            <g
+               class="label"
+               data-id="L_SA_HB_0"
+               transform="translate(-22.824997,-10.5)"
+               id="g34">
+              <foreignObject
+                 width="45.649993896484375"
+                 height="21">
+                <xhtml:div
+                   style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;"
+                   class="labelBkg">
+                  <xhtml:span
+                     class="edgeLabel">
+                    <xhtml:p>rolling</xhtml:p>
+                  </xhtml:span>
+                </xhtml:div>
+              </foreignObject>
+            </g>
+          </g>
+          <g
+             class="edgeLabel"
+             transform="translate(265.3375,726.7)"
+             id="g37">
+            <g
+               class="label"
+               data-id="L_I2_HB_0"
+               transform="translate(-22.824997,-10.5)"
+               id="g36">
+              <foreignObject
+                 width="45.649993896484375"
+                 height="21">
+                <xhtml:div
+                   style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;"
+                   class="labelBkg">
+                  <xhtml:span
+                     class="edgeLabel">
+                    <xhtml:p>rolling</xhtml:p>
+                  </xhtml:span>
+                </xhtml:div>
+              </foreignObject>
+            </g>
+          </g>
+          <g
+             class="edgeLabel"
+             transform="translate(193.32181,801.76634)"
+             id="g39">
+            <g
+               class="label"
+               data-id="L_I3_HB_0"
+               transform="translate(-22.824997,-10.5)"
+               id="g38">
+              <foreignObject
+                 width="45.649993896484375"
+                 height="21">
+                <xhtml:div
+                   style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;"
+                   class="labelBkg">
+                  <xhtml:span
+                     class="edgeLabel">
+                    <xhtml:p>rolling</xhtml:p>
+                  </xhtml:span>
+                </xhtml:div>
+              </foreignObject>
+            </g>
+          </g>
+        </g>
+        <g
+           class="nodes"
+           id="g55">
+          <g
+             class="node default"
+             id="graph-15158-flowchart-File-0"
+             data-look="classic"
+             transform="translate(253.925,33.5)">
+            <rect
+               class="basic label-container"
+               x="-64.158333"
+               y="-25.5"
+               width="128.31667"
+               height="51"
+               id="rect40" />
+            <g
+               class="label"
+               transform="translate(-34.158333,-10.5)"
+               id="g41">
+              <rect
+                 id="rect41"
+                 width="0"
+                 height="0"
+                 x="0"
+                 y="0" />
+              <foreignObject
+                 width="68.31666564941406"
+                 height="21">
+                <xhtml:div
+                   style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;">
+                  <xhtml:span
+                     class="nodeLabel">
+                    <xhtml:p>Document</xhtml:p>
+                  </xhtml:span>
+                </xhtml:div>
+              </foreignObject>
+            </g>
+          </g>
+          <g
+             class="node default"
+             id="graph-15158-flowchart-I0-1"
+             data-look="classic"
+             transform="translate(177.9875,184.5)">
+            <rect
+               class="basic label-container"
+               x="-94.050003"
+               y="-25.5"
+               width="188.10001"
+               height="51"
+               id="rect42" />
+            <g
+               class="label"
+               transform="translate(-64.050003,-10.5)"
+               id="g43">
+              <rect
+                 id="rect43"
+                 width="0"
+                 height="0"
+                 x="0"
+                 y="0" />
+              <foreignObject
+                 width="128.10000610351562"
+                 height="21">
+                <xhtml:div
+                   style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;">
+                  <xhtml:span
+                     class="nodeLabel">
+                    <xhtml:p>Visual Signature 0</xhtml:p>
+                  </xhtml:span>
+                </xhtml:div>
+              </foreignObject>
+            </g>
+          </g>
+          <g
+             class="node default"
+             id="graph-15158-flowchart-I1-2"
+             data-look="classic"
+             transform="translate(102.05,285.5)">
+            <rect
+               class="basic label-container"
+               x="-94.050003"
+               y="-25.5"
+               width="188.10001"
+               height="51"
+               id="rect44" />
+            <g
+               class="label"
+               transform="translate(-64.050003,-10.5)"
+               id="g45">
+              <rect
+                 id="rect45"
+                 width="0"
+                 height="0"
+                 x="0"
+                 y="0" />
+              <foreignObject
+                 width="128.10000610351562"
+                 height="21">
+                <xhtml:div
+                   style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;">
+                  <xhtml:span
+                     class="nodeLabel">
+                    <xhtml:p>Visual Signature 1</xhtml:p>
+                  </xhtml:span>
+                </xhtml:div>
+              </foreignObject>
+            </g>
+          </g>
+          <g
+             class="node default"
+             id="graph-15158-flowchart-SA-3"
+             data-look="classic"
+             transform="translate(177.9875,511.2)">
+            <g
+               class="basic label-container outer-path"
+               id="g46">
+              <path
+                 d="m -11.5,-18 c 4.7713142,0 9.5426284,0 23,0 0,0 0,0 0,0 0.323126,0.01036 0.646252,0.02072 1.153264,0.03698 0.352738,0.03403 0.705476,0.06806 1.148525,0.110797 0.311862,0.05042 0.623725,0.100839 1.139066,0.184155 0.3282,0.07491 0.656399,0.149819 1.124928,0.256757 0.412549,0.122443 0.825098,0.244885 1.106165,0.328305 0.271397,0.09988 0.542793,0.199753 1.082858,0.398501 0.298246,0.132025 0.596493,0.26405 1.055101,0.467062 0.344502,0.179727 0.689004,0.359453 1.023009,0.533703 0.301788,0.182946 0.603575,0.365891 0.986712,0.598151 0.283512,0.197766 0.567024,0.395531 0.946362,0.660141 0.23158,0.184679 0.46316,0.369358 0.902121,0.719418 0.272006,0.247029 0.544012,0.494057 0.854175,0.775739 0.319983,0.330409 0.639967,0.660818 0.802718,0.828872 0.184417,0.216627 0.368835,0.433254 0.747963,0.8786 0.162042,0.217121 0.324084,0.434243 0.690134,0.924716 0.13013,0.199915 0.26026,0.3998307 0.629469,0.9670338 0.177995,0.3160489 0.355991,0.6320979 0.566218,1.005377 0.126399,0.2624718 0.252799,0.5249436 0.500639,1.039589 0.156141,0.3856714 0.312282,0.7713427 0.433005,1.0695292 0.128355,0.3865869 0.256711,0.7731738 0.363589,1.0950744 0.114638,0.4371614 0.229275,0.8743228 0.292681,1.1161198 0.08539,0.4384705 0.170785,0.876941 0.22057,1.1325787 0.05598,0.4341273 0.111949,0.8682546 0.147552,1.1443836 0.02436,0.3793499 0.04871,0.75869981 0.07393,1.1514861 0,0.32050685 0,0.6410137 0,1.1538568 -0.02504,0.39003954 -0.05008,0.7800791 -0.07393,1.1514861 -0.04822,0.3739648 -0.09643,0.7479296 -0.147552,1.1443836 -0.0821,0.4215426 -0.164191,0.8430852 -0.22057,1.1325787 -0.09215,0.3513974 -0.184294,0.7027947 -0.292681,1.1161198 -0.13945,0.4200025 -0.278901,0.840005 -0.363589,1.0950744 -0.102357,0.2528236 -0.204714,0.5056472 -0.433005,1.0695292 -0.132682,0.2755173 -0.265364,0.5510347 -0.500639,1.039589 -0.199629,0.3544599 -0.399257,0.7089197 -0.566218,1.005377 -0.241219,0.3705763 -0.482437,0.7411528 -0.629469,0.9670338 -0.190577,0.255355 -0.381154,0.510711 -0.690134,0.924716 -0.195284,0.229392 -0.390567,0.458783 -0.747963,0.8786 -0.254429,0.262718 -0.508857,0.525437 -0.802718,0.828872 -0.27586,0.250529 -0.551719,0.501057 -0.854175,0.775739 -0.273567,0.218162 -0.547133,0.436325 -0.902121,0.719418 -0.326322,0.227628 -0.652643,0.455255 -0.946362,0.660141 -0.241096,0.146154 -0.482192,0.292308 -0.986712,0.598151 -0.352008,0.183642 -0.704015,0.367284 -1.023009,0.533703 -0.225398,0.09978 -0.450796,0.199554 -1.055101,0.467062 -0.331861,0.122128 -0.663722,0.244255 -1.082858,0.398501 -0.413363,0.122684 -0.826727,0.245369 -1.106165,0.328305 -0.361921,0.08261 -0.723841,0.165211 -1.124928,0.256757 -0.370235,0.05986 -0.74047,0.119713 -1.139066,0.184155 -0.382408,0.03689 -0.764817,0.07378 -1.148525,0.110797 C 12.205141,17.977387 11.757018,17.991758 11.5,18 c 0,0 0,0 0,0 -8.581358,0 -17.162716,0 -23,0 -0.398273,-0.01277 -0.796547,-0.02554 -1.153264,-0.03698 -0.326898,-0.03154 -0.653797,-0.06307 -1.148525,-0.110797 -0.308353,-0.04985 -0.616705,-0.0997 -1.139066,-0.184155 -0.276804,-0.06318 -0.553608,-0.126357 -1.124928,-0.256757 -0.307261,-0.09119 -0.614523,-0.182388 -1.106165,-0.328305 -0.280041,-0.103057 -0.560082,-0.206115 -1.082858,-0.398501 -0.262324,-0.116124 -0.524649,-0.232247 -1.055101,-0.467062 -0.219975,-0.114761 -0.439951,-0.229522 -1.023009,-0.533703 -0.218239,-0.132298 -0.436479,-0.264597 -0.986712,-0.598151 -0.235146,-0.164027 -0.470291,-0.328055 -0.946362,-0.660141 -0.300813,-0.23989 -0.601626,-0.479781 -0.902121,-0.719418 -0.304428,-0.276473 -0.608855,-0.552946 -0.854175,-0.775739 -0.174642,-0.180332 -0.349284,-0.360664 -0.802718,-0.828872 -0.289595,-0.340175 -0.57919,-0.68035 -0.747963,-0.8786 -0.271882,-0.364297 -0.543763,-0.728594 -0.690134,-0.924716 -0.176535,-0.271206 -0.35307,-0.5424118 -0.629469,-0.9670338 -0.116679,-0.207176 -0.233358,-0.414352 -0.566218,-1.005377 -0.13966,-0.2900074 -0.27932,-0.5800149 -0.500639,-1.039589 -0.147215,-0.3636235 -0.29443,-0.7272469 -0.433005,-1.0695292 -0.08699,-0.2620084 -0.173985,-0.5240168 -0.363589,-1.0950744 -0.111883,-0.4266577 -0.223766,-0.8533153 -0.292681,-1.1161198 -0.0573,-0.2942237 -0.114601,-0.5884474 -0.22057,-1.1325787 -0.05067,-0.3929605 -0.101333,-0.785921 -0.147552,-1.1443836 -0.02028,-0.3158678 -0.04056,-0.6317355 -0.07393,-1.1514861 0,-0.28156452 0,-0.56312904 0,-1.1538568 0.02539,-0.39546377 0.05078,-0.7909275 0.07393,-1.1514861 0.0441,-0.3420561 0.08821,-0.6841122 0.147552,-1.1443836 0.05314,-0.2728427 0.106272,-0.5456855 0.22057,-1.1325787 0.101004,-0.3851732 0.202008,-0.7703463 0.292681,-1.1161198 0.116019,-0.3494309 0.232038,-0.6988619 0.363589,-1.0950744 0.129336,-0.319462 0.258672,-0.6389241 0.433005,-1.0695292 0.128457,-0.266744 0.256914,-0.533488 0.500639,-1.039589 0.13956,-0.2478014 0.279119,-0.4956028 0.566218,-1.005377 0.233318,-0.3584389 0.466636,-0.7168778 0.629469,-0.9670338 0.241923,-0.324155 0.483846,-0.648309 0.690134,-0.924716 0.260858,-0.306419 0.521717,-0.612838 0.747963,-0.8786 0.234324,-0.241959 0.468649,-0.483918 0.802718,-0.828872 0.305449,-0.277401 0.610898,-0.554801 0.854175,-0.775739 0.220484,-0.17583 0.440967,-0.35166 0.902121,-0.719418 0.238737,-0.166533 0.477474,-0.333065 0.946362,-0.660141 0.350301,-0.212355 0.700602,-0.424709 0.986712,-0.598151 0.3977,-0.207479 0.7954,-0.414959 1.023009,-0.533703 0.371282,-0.164355 0.742563,-0.328711 1.055101,-0.467062 0.427185,-0.157208 0.854369,-0.314415 1.082858,-0.398501 0.367643,-0.109115 0.735286,-0.218229 1.106165,-0.328305 0.24976,-0.05701 0.49952,-0.114012 1.124928,-0.256757 0.455424,-0.07363 0.910848,-0.147259 1.139066,-0.184155 0.361697,-0.03489 0.723395,-0.06978 1.148525,-0.110797 0.435791,-0.01397 0.871582,-0.02795 1.153264,-0.03698 0,0 0,0 0,0"
+                 stroke="none"
+                 stroke-width="0"
+                 fill="#111113"
+                 id="path45" />
+              <path
+                 d="m -11.5,-18 c 8.0403646,0 16.0807292,0 23,0 m -23,0 c 6.5184416,0 13.0368833,0 23,0 m 0,0 c 0,0 0,0 0,0 m 0,0 c 0,0 0,0 0,0 m 0,0 c 0.345114,0.01107 0.690228,0.02213 1.153264,0.03698 M 11.5,-18 c 0.393472,0.01262 0.786945,0.02524 1.153264,0.03698 m 0,0 c 0.265987,0.02566 0.531973,0.05132 1.148525,0.110797 m -1.148525,-0.110797 c 0.256127,0.02471 0.512255,0.04942 1.148525,0.110797 m 0,0 c 0.274433,0.04437 0.548867,0.08874 1.139066,0.184155 m -1.139066,-0.184155 c 0.281612,0.04553 0.563224,0.09106 1.139066,0.184155 m 0,0 c 0.326727,0.07457 0.653453,0.149147 1.124928,0.256757 m -1.124928,-0.256757 c 0.286458,0.06538 0.572917,0.130765 1.124928,0.256757 m 0,0 c 0.277913,0.08248 0.555826,0.164967 1.106165,0.328305 m -1.106165,-0.328305 c 0.41628,0.12355 0.83256,0.2471 1.106165,0.328305 m 0,0 c 0.233704,0.08601 0.467408,0.17201 1.082858,0.398501 m -1.082858,-0.398501 c 0.292381,0.107599 0.584762,0.215198 1.082858,0.398501 m 0,0 c 0.218269,0.09662 0.436537,0.193242 1.055101,0.467062 m -1.055101,-0.467062 c 0.310591,0.13749 0.621181,0.274979 1.055101,0.467062 m 0,0 c 0.251046,0.130971 0.502091,0.261941 1.023009,0.533703 m -1.023009,-0.533703 c 0.369853,0.192953 0.739707,0.385905 1.023009,0.533703 m 0,0 c 0.301521,0.182784 0.603042,0.365568 0.986712,0.598151 m -0.986712,-0.598151 c 0.289261,0.175352 0.578522,0.350704 0.986712,0.598151 m 0,0 c 0.368018,0.256713 0.736036,0.513426 0.946362,0.660141 m -0.946362,-0.660141 c 0.208473,0.145422 0.416946,0.290843 0.946362,0.660141 m 0,0 c 0.187587,0.149596 0.375175,0.299192 0.902121,0.719418 m -0.902121,-0.719418 c 0.36072,0.287665 0.721441,0.57533 0.902121,0.719418 m 0,0 c 0.289917,0.263295 0.579834,0.526589 0.854175,0.775739 m -0.854175,-0.775739 c 0.298051,0.270681 0.596101,0.541363 0.854175,0.775739 m 0,0 c 0.241341,0.249204 0.482682,0.498408 0.802718,0.828872 m -0.802718,-0.828872 c 0.174929,0.180629 0.349859,0.361258 0.802718,0.828872 m 0,0 c 0.200175,0.235137 0.40035,0.470273 0.747963,0.8786 m -0.747963,-0.8786 c 0.154546,0.181539 0.309093,0.363078 0.747963,0.8786 m 0,0 c 0.159633,0.213894 0.319267,0.427789 0.690134,0.924716 m -0.690134,-0.924716 c 0.225716,0.30244 0.451433,0.604879 0.690134,0.924716 m 0,0 c 0.231839,0.3561675 0.463678,0.7123349 0.629469,0.9670338 M 26.263101,-10.2981 c 0.174187,0.267599 0.348374,0.5351972 0.629469,0.9670338 m 0,0 c 0.22194,0.3940768 0.44388,0.7881536 0.566218,1.005377 m -0.566218,-1.005377 c 0.180095,0.3197779 0.360191,0.6395558 0.566218,1.005377 m 0,0 c 0.162749,0.3379518 0.325498,0.6759036 0.500639,1.039589 m -0.500639,-1.039589 c 0.158615,0.329368 0.31723,0.658736 0.500639,1.039589 m 0,0 c 0.124246,0.3068892 0.248492,0.6137784 0.433005,1.0695292 m -0.433005,-1.0695292 c 0.172926,0.427131 0.345853,0.8542619 0.433005,1.0695292 m 0,0 c 0.08221,0.2476099 0.164424,0.4952197 0.363589,1.0950744 M 28.392432,-6.216571 c 0.09801,0.2951827 0.196014,0.5903653 0.363589,1.0950744 m 0,0 c 0.0691,0.2635165 0.138205,0.5270329 0.292681,1.1161198 m -0.292681,-1.1161198 c 0.07526,0.2869918 0.150517,0.5739836 0.292681,1.1161198 m 0,0 c 0.04667,0.2396297 0.09334,0.4792594 0.22057,1.1325787 m -0.22057,-1.1325787 c 0.05732,0.2943298 0.114642,0.5886596 0.22057,1.1325787 m 0,0 c 0.04667,0.3619956 0.09335,0.7239913 0.147552,1.1443836 m -0.147552,-1.1443836 c 0.05435,0.4214943 0.108691,0.8429887 0.147552,1.1443836 m 0,0 c 0.01506,0.2345333 0.03012,0.4690667 0.07393,1.1514861 m -0.07393,-1.1514861 c 0.0179,0.2788587 0.03581,0.5577173 0.07393,1.1514861 m 0,0 c 0,0.34516734 0,0.69033468 0,1.1538568 m 0,-1.1538568 c 0,0.39981916 0,0.79963832 0,1.1538568 m 0,0 c -0.01602,0.24948063 -0.03203,0.4989613 -0.07393,1.1514861 m 0.07393,-1.1514861 c -0.02798,0.43577 -0.05596,0.8715399 -0.07393,1.1514861 m 0,0 c -0.04175,0.3237722 -0.08349,0.6475445 -0.147552,1.1443836 m 0.147552,-1.1443836 c -0.05566,0.4316903 -0.111321,0.8633807 -0.147552,1.1443836 m 0,0 c -0.04794,0.2461629 -0.09588,0.4923257 -0.22057,1.1325787 m 0.22057,-1.1325787 c -0.0679,0.348636 -0.135794,0.697272 -0.22057,1.1325787 m 0,0 c -0.0805,0.3069917 -0.161005,0.6139833 -0.292681,1.1161198 m 0.292681,-1.1161198 c -0.105795,0.4034424 -0.21159,0.8068847 -0.292681,1.1161198 m 0,0 c -0.09179,0.276461 -0.183582,0.5529221 -0.363589,1.0950744 m 0.363589,-1.0950744 c -0.09396,0.2829882 -0.187917,0.5659765 -0.363589,1.0950744 m 0,0 C 28.263478,6.5350892 28.134524,6.8536074 27.959427,7.2861002 M 28.392432,6.216571 c -0.12727,0.3143596 -0.254541,0.6287191 -0.433005,1.0695292 m 0,0 c -0.182764,0.379513 -0.365528,0.7590261 -0.500639,1.039589 m 0.500639,-1.039589 c -0.147253,0.3057751 -0.294507,0.6115503 -0.500639,1.039589 m 0,0 c -0.178261,0.3165196 -0.356521,0.6330392 -0.566218,1.005377 m 0.566218,-1.005377 c -0.127543,0.2264647 -0.255086,0.4529295 -0.566218,1.005377 m 0,0 C 26.673543,9.6675498 26.454517,10.004033 26.263101,10.2981 M 26.89257,9.3310662 C 26.702497,9.6230687 26.512425,9.9150712 26.263101,10.2981 m 0,0 c -0.269028,0.360473 -0.538056,0.720945 -0.690134,0.924716 M 26.263101,10.2981 c -0.236882,0.3174 -0.473764,0.6348 -0.690134,0.924716 m 0,0 c -0.192848,0.226531 -0.385696,0.453061 -0.747963,0.8786 m 0.747963,-0.8786 c -0.176965,0.207873 -0.35393,0.415746 -0.747963,0.8786 m 0,0 c -0.25544,0.263762 -0.510879,0.527525 -0.802718,0.828872 m 0.802718,-0.828872 c -0.195295,0.201658 -0.39059,0.403316 -0.802718,0.828872 m 0,0 c -0.277038,0.251599 -0.554076,0.503198 -0.854175,0.775739 m 0.854175,-0.775739 c -0.224314,0.203716 -0.448628,0.407432 -0.854175,0.775739 m 0,0 c -0.301081,0.240105 -0.602163,0.480209 -0.902121,0.719418 m 0.902121,-0.719418 c -0.235116,0.187499 -0.470232,0.374998 -0.902121,0.719418 m 0,0 c -0.240386,0.167682 -0.480771,0.335365 -0.946362,0.660141 m 0.946362,-0.660141 c -0.298897,0.208498 -0.597794,0.416995 -0.946362,0.660141 m 0,0 c -0.274387,0.166335 -0.548775,0.33267 -0.986712,0.598151 m 0.986712,-0.598151 c -0.231579,0.140384 -0.463158,0.280769 -0.986712,0.598151 m 0,0 c -0.234633,0.122408 -0.469267,0.244816 -1.023009,0.533703 m 1.023009,-0.533703 c -0.386154,0.201456 -0.772308,0.402912 -1.023009,0.533703 m 0,0 c -0.393531,0.174204 -0.787062,0.348409 -1.055101,0.467062 m 1.055101,-0.467062 c -0.352667,0.156115 -0.705335,0.312231 -1.055101,0.467062 m 0,0 c -0.298871,0.109987 -0.597742,0.219974 -1.082858,0.398501 m 1.082858,-0.398501 c -0.303238,0.111594 -0.606477,0.223189 -1.082858,0.398501 m 0,0 c -0.331935,0.09852 -0.66387,0.197034 -1.106165,0.328305 m 1.106165,-0.328305 c -0.245267,0.07279 -0.490534,0.145588 -1.106165,0.328305 m 0,0 c -0.365998,0.08354 -0.731995,0.167073 -1.124928,0.256757 m 1.124928,-0.256757 c -0.301506,0.06882 -0.603012,0.137633 -1.124928,0.256757 m 0,0 c -0.354641,0.05734 -0.709283,0.114671 -1.139066,0.184155 m 1.139066,-0.184155 c -0.360172,0.05823 -0.720345,0.11646 -1.139066,0.184155 m 0,0 c -0.413628,0.0399 -0.827255,0.07981 -1.148525,0.110797 m 1.148525,-0.110797 c -0.40811,0.03937 -0.816219,0.07874 -1.148525,0.110797 m 0,0 C 12.286464,17.97478 11.919664,17.986542 11.5,18 m 1.153264,-0.03698 C 12.197775,17.977624 11.742285,17.99223 11.5,18 m 0,0 c 0,0 0,0 0,0 m 0,0 c 0,0 0,0 0,0 m 0,0 c -9.13544,0 -18.27088,0 -23,0 m 23,0 c -6.0007591,0 -12.00151812,0 -23,0 m 0,0 c -0.231781,-0.0074 -0.463562,-0.01487 -1.153264,-0.03698 M -11.5,18 c -0.402072,-0.01289 -0.804144,-0.02579 -1.153264,-0.03698 m 0,0 c -0.241528,-0.0233 -0.483057,-0.0466 -1.148525,-0.110797 m 1.148525,0.110797 c -0.380127,-0.03667 -0.760254,-0.07334 -1.148525,-0.110797 m 0,0 c -0.387054,-0.06258 -0.774109,-0.125152 -1.139066,-0.184155 m 1.139066,0.184155 c -0.441273,-0.07134 -0.882546,-0.142683 -1.139066,-0.184155 m 0,0 c -0.315448,-0.072 -0.630895,-0.143998 -1.124928,-0.256757 m 1.124928,0.256757 c -0.352232,-0.08039 -0.704464,-0.160789 -1.124928,-0.256757 m 0,0 c -0.357836,-0.106204 -0.715672,-0.212408 -1.106165,-0.328305 m 1.106165,0.328305 c -0.257317,-0.07637 -0.514635,-0.152742 -1.106165,-0.328305 m 0,0 c -0.355221,-0.130724 -0.710441,-0.261449 -1.082858,-0.398501 m 1.082858,0.398501 c -0.373797,-0.13756 -0.747594,-0.275121 -1.082858,-0.398501 m 0,0 c -0.244514,-0.108239 -0.489027,-0.216478 -1.055101,-0.467062 m 1.055101,0.467062 c -0.212704,-0.09416 -0.425407,-0.188315 -1.055101,-0.467062 m 0,0 c -0.275971,-0.143974 -0.551942,-0.287948 -1.023009,-0.533703 m 1.023009,0.533703 c -0.26105,-0.13619 -0.522101,-0.27238 -1.023009,-0.533703 m 0,0 c -0.352109,-0.213451 -0.704218,-0.426901 -0.986712,-0.598151 m 0.986712,0.598151 c -0.226868,-0.137529 -0.453736,-0.275058 -0.986712,-0.598151 m 0,0 c -0.299558,-0.208958 -0.599115,-0.417917 -0.946362,-0.660141 m 0.946362,0.660141 c -0.293256,-0.204563 -0.586512,-0.409125 -0.946362,-0.660141 m 0,0 c -0.182111,-0.145229 -0.364222,-0.290458 -0.902121,-0.719418 m 0.902121,0.719418 c -0.262492,-0.209331 -0.524985,-0.418662 -0.902121,-0.719418 m 0,0 c -0.330833,-0.300454 -0.661667,-0.600908 -0.854175,-0.775739 m 0.854175,0.775739 c -0.239409,-0.217425 -0.478818,-0.43485 -0.854175,-0.775739 m 0,0 c -0.206492,-0.21322 -0.412984,-0.42644 -0.802718,-0.828872 m 0.802718,0.828872 c -0.220205,-0.227379 -0.440409,-0.454759 -0.802718,-0.828872 m 0,0 c -0.191153,-0.224539 -0.382305,-0.449077 -0.747963,-0.8786 m 0.747963,0.8786 c -0.270413,-0.317643 -0.540827,-0.635286 -0.747963,-0.8786 m 0,0 c -0.162537,-0.217785 -0.325075,-0.435571 -0.690134,-0.924716 m 0.690134,0.924716 c -0.222201,-0.297729 -0.444402,-0.595458 -0.690134,-0.924716 m 0,0 C -26.500956,9.9326898 -26.738812,9.5672798 -26.89257,9.3310662 m 0.629469,0.9670338 c -0.127412,-0.195739 -0.254824,-0.3914788 -0.629469,-0.9670338 m 0,0 c -0.161082,-0.2860183 -0.322165,-0.5720367 -0.566218,-1.005377 m 0.566218,1.005377 c -0.220704,-0.3918835 -0.441409,-0.783767 -0.566218,-1.005377 m 0,0 c -0.105587,-0.2192539 -0.211174,-0.4385078 -0.500639,-1.039589 m 0.500639,1.039589 C -27.601344,8.0296683 -27.7439,7.7336474 -27.959427,7.2861002 m 0,0 C -28.101413,6.9353934 -28.243398,6.5846867 -28.392432,6.216571 m 0.433005,1.0695292 c -0.0873,-0.2156306 -0.174599,-0.4312612 -0.433005,-1.0695292 m 0,0 c -0.08936,-0.2691434 -0.178723,-0.5382867 -0.363589,-1.0950744 m 0.363589,1.0950744 c -0.09876,-0.2974486 -0.197519,-0.5948973 -0.363589,-1.0950744 m 0,0 c -0.07931,-0.3024361 -0.158617,-0.6048722 -0.292681,-1.1161198 m 0.292681,1.1161198 c -0.09332,-0.355881 -0.186646,-0.7117619 -0.292681,-1.1161198 m 0,0 c -0.06999,-0.3594024 -0.139988,-0.7188048 -0.22057,-1.1325787 m 0.22057,1.1325787 c -0.0652,-0.3347828 -0.130398,-0.6695655 -0.22057,-1.1325787 m 0,0 c -0.04267,-0.3309648 -0.08535,-0.6619296 -0.147552,-1.1443836 m 0.147552,1.1443836 c -0.05297,-0.4108004 -0.105934,-0.8216009 -0.147552,-1.1443836 m 0,0 c -0.02786,-0.433966 -0.05572,-0.8679319 -0.07393,-1.1514861 m 0.07393,1.1514861 c -0.02747,-0.4277919 -0.05493,-0.85558373 -0.07393,-1.1514861 m 0,0 c 0,-0.24231892 0,-0.48463783 0,-1.1538568 m 0,1.1538568 c 0,-0.24381886 0,-0.48763771 0,-1.1538568 m 0,0 c 0.01861,-0.2897877 0.03721,-0.5795754 0.07393,-1.1514861 m -0.07393,1.1514861 c 0.01646,-0.25631271 0.03291,-0.5126254 0.07393,-1.1514861 m 0,0 c 0.03896,-0.3021358 0.07791,-0.6042716 0.147552,-1.1443836 m -0.147552,1.1443836 c 0.03779,-0.2931313 0.07559,-0.5862627 0.147552,-1.1443836 m 0,0 c 0.04536,-0.2329004 0.09071,-0.4658008 0.22057,-1.1325787 m -0.22057,1.1325787 c 0.05084,-0.2610646 0.101685,-0.5221292 0.22057,-1.1325787 m 0,0 c 0.09025,-0.3441693 0.180503,-0.6883387 0.292681,-1.1161198 m -0.292681,1.1161198 c 0.107036,-0.4081752 0.214072,-0.8163505 0.292681,-1.1161198 m 0,0 c 0.07598,-0.2288502 0.151967,-0.4577004 0.363589,-1.0950744 m -0.363589,1.0950744 c 0.101092,-0.3044739 0.202184,-0.6089479 0.363589,-1.0950744 m 0,0 c 0.119553,-0.295296 0.239105,-0.590592 0.433005,-1.0695292 m -0.433005,1.0695292 c 0.151377,-0.3739029 0.302753,-0.7478058 0.433005,-1.0695292 m 0,0 c 0.11654,-0.2419979 0.23308,-0.4839959 0.500639,-1.039589 m -0.500639,1.039589 c 0.103043,-0.2139711 0.206086,-0.4279422 0.500639,-1.039589 m 0,0 c 0.158955,-0.2822401 0.31791,-0.5644801 0.566218,-1.005377 m -0.566218,1.005377 c 0.156803,-0.2784193 0.313606,-0.5568385 0.566218,-1.005377 m 0,0 c 0.167919,-0.2579685 0.335838,-0.515937 0.629469,-0.9670338 m -0.629469,0.9670338 c 0.201991,-0.3103125 0.403982,-0.6206249 0.629469,-0.9670338 m 0,0 c 0.2352,-0.315145 0.470399,-0.630291 0.690134,-0.924716 m -0.690134,0.924716 c 0.232539,-0.31158 0.465077,-0.62316 0.690134,-0.924716 m 0,0 c 0.181382,-0.213062 0.362764,-0.426124 0.747963,-0.8786 m -0.747963,0.8786 c 0.194167,-0.22808 0.388333,-0.456159 0.747963,-0.8786 m 0,0 c 0.291926,-0.301438 0.583853,-0.602876 0.802718,-0.828872 m -0.802718,0.828872 c 0.301984,-0.311823 0.603968,-0.623647 0.802718,-0.828872 m 0,0 c 0.275302,-0.250022 0.550603,-0.500043 0.854175,-0.775739 m -0.854175,0.775739 c 0.326587,-0.296598 0.653174,-0.593196 0.854175,-0.775739 m 0,0 c 0.346561,-0.276373 0.693121,-0.552746 0.902121,-0.719418 m -0.902121,0.719418 c 0.232937,-0.185761 0.465874,-0.371522 0.902121,-0.719418 m 0,0 c 0.331394,-0.231166 0.662787,-0.462331 0.946362,-0.660141 m -0.946362,0.660141 c 0.377768,-0.263515 0.755537,-0.527029 0.946362,-0.660141 m 0,0 c 0.296124,-0.179512 0.592249,-0.359025 0.986712,-0.598151 m -0.986712,0.598151 c 0.380649,-0.230752 0.761298,-0.461503 0.986712,-0.598151 m 0,0 c 0.305618,-0.15944 0.611235,-0.318881 1.023009,-0.533703 m -1.023009,0.533703 c 0.327216,-0.170708 0.654432,-0.341417 1.023009,-0.533703 m 0,0 c 0.297758,-0.131808 0.595516,-0.263617 1.055101,-0.467062 m -1.055101,0.467062 c 0.32239,-0.142712 0.64478,-0.285425 1.055101,-0.467062 m 0,0 c 0.248459,-0.09144 0.496917,-0.18287 1.082858,-0.398501 m -1.082858,0.398501 c 0.407349,-0.149908 0.814699,-0.299816 1.082858,-0.398501 m 0,0 c 0.391856,-0.116301 0.783712,-0.232602 1.106165,-0.328305 m -1.106165,0.328305 c 0.310609,-0.09219 0.621219,-0.184375 1.106165,-0.328305 m 0,0 c 0.234781,-0.05359 0.469561,-0.107174 1.124928,-0.256757 m -1.124928,0.256757 c 0.273398,-0.0624 0.546796,-0.124802 1.124928,-0.256757 m 0,0 c 0.258263,-0.04175 0.516527,-0.08351 1.139066,-0.184155 m -1.139066,0.184155 c 0.332851,-0.05381 0.665702,-0.107625 1.139066,-0.184155 m 0,0 c 0.25253,-0.02436 0.50506,-0.04872 1.148525,-0.110797 m -1.148525,0.110797 c 0.419765,-0.04049 0.83953,-0.08099 1.148525,-0.110797 m 0,0 c 0.445895,-0.0143 0.89179,-0.0286 1.153264,-0.03698 m -1.153264,0.03698 C -12.27992,-17.974989 -11.906576,-17.986962 -11.5,-18 m 0,0 c 0,0 0,0 0,0 m 0,0 c 0,0 0,0 0,0"
+                 stroke="#FFFFFF"
+                 stroke-width="1.3"
+                 fill="none"
+                 stroke-dasharray="none"
+                 id="path46" />
+            </g>
+            <g
+               class="label"
+               transform="translate(-17.5,-10.5)"
+               id="g47">
+              <rect
+                 id="rect46"
+                 width="0"
+                 height="0"
+                 x="0"
+                 y="0" />
+              <foreignObject
+                 width="35"
+                 height="21">
+                <xhtml:div
+                   style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;">
+                  <xhtml:span
+                     class="nodeLabel">
+                    <xhtml:p>Sig A</xhtml:p>
+                  </xhtml:span>
+                </xhtml:div>
+              </foreignObject>
+            </g>
+          </g>
+          <g
+             class="node default"
+             id="graph-15158-flowchart-I2-4"
+             data-look="classic"
+             transform="translate(156.575,604.7)">
+            <rect
+               class="basic label-container"
+               x="-94.050003"
+               y="-25.5"
+               width="188.10001"
+               height="51"
+               id="rect47" />
+            <g
+               class="label"
+               transform="translate(-64.050003,-10.5)"
+               id="g48">
+              <rect
+                 id="rect48"
+                 width="0"
+                 height="0"
+                 x="0"
+                 y="0" />
+              <foreignObject
+                 width="128.10000610351562"
+                 height="21">
+                <xhtml:div
+                   style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;">
+                  <xhtml:span
+                     class="nodeLabel">
+                    <xhtml:p>Visual Signature 2</xhtml:p>
+                  </xhtml:span>
+                </xhtml:div>
+              </foreignObject>
+            </g>
+          </g>
+          <g
+             class="node default"
+             id="graph-15158-flowchart-I3-5"
+             data-look="classic"
+             transform="translate(113.4625,726.7)">
+            <rect
+               class="basic label-container"
+               x="-94.050003"
+               y="-25.5"
+               width="188.10001"
+               height="51"
+               id="rect49" />
+            <g
+               class="label"
+               transform="translate(-64.050003,-10.5)"
+               id="g50">
+              <rect
+                 id="rect50"
+                 width="0"
+                 height="0"
+                 x="0"
+                 y="0" />
+              <foreignObject
+                 width="128.10000610351562"
+                 height="21">
+                <xhtml:div
+                   style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;">
+                  <xhtml:span
+                     class="nodeLabel">
+                    <xhtml:p>Visual Signature 3</xhtml:p>
+                  </xhtml:span>
+                </xhtml:div>
+              </foreignObject>
+            </g>
+          </g>
+          <g
+             class="node default"
+             id="graph-15158-flowchart-SB-6"
+             data-look="classic"
+             transform="translate(156.575,952.39999)">
+            <g
+               class="basic label-container outer-path"
+               id="g51">
+              <path
+                 d="m -11.150002,-18 c 5.2229415,0 10.44588259,0 22.300004,0 0,0 0,0 0,0 0.383714,0.01231 0.767428,0.02461 1.153263,0.03698 0.349093,0.03368 0.698186,0.06735 1.148525,0.110797 0.253611,0.041 0.507221,0.082 1.139067,0.184155 0.410321,0.09365 0.820641,0.187306 1.124927,0.256757 0.316205,0.09385 0.632409,0.187696 1.106165,0.328305 0.292569,0.107668 0.585138,0.215335 1.082859,0.398501 0.314018,0.139007 0.628036,0.278014 1.055101,0.467062 0.379543,0.198008 0.759086,0.396015 1.023008,0.533703 0.238485,0.144571 0.476969,0.289142 0.986713,0.598151 0.363002,0.253215 0.726004,0.506429 0.946361,0.660141 0.355648,0.28362 0.711297,0.56724 0.902122,0.719418 0.332848,0.302284 0.665697,0.604568 0.854174,0.775739 0.163195,0.168512 0.32639,0.337023 0.802718,0.828872 0.209269,0.245818 0.418537,0.491636 0.747963,0.8786 0.270709,0.362725 0.541418,0.72545 0.690134,0.924716 0.192423,0.295613 0.384846,0.591226 0.629469,0.9670338 0.182565,0.3241624 0.36513,0.6483248 0.566218,1.005377 0.186335,0.3869287 0.37267,0.7738574 0.50064,1.039589 0.168852,0.4170694 0.337705,0.8341388 0.433004,1.0695292 0.127854,0.3850748 0.255707,0.7701497 0.36359,1.0950744 0.09959,0.3797913 0.199186,0.7595825 0.292681,1.1161198 0.08213,0.4217194 0.16426,0.8434387 0.22057,1.1325787 0.03047,0.2363368 0.06094,0.4726737 0.147552,1.1443836 0.02007,0.3125305 0.04013,0.6250611 0.07393,1.1514861 0,0.38767443 0,0.77534885 0,1.1538568 -0.02539,0.39543063 -0.05078,0.7908613 -0.07393,1.1514861 -0.03364,0.2608594 -0.06727,0.5217189 -0.147552,1.1443836 -0.04996,0.2565421 -0.09992,0.5130843 -0.22057,1.1325787 -0.07427,0.2832406 -0.148549,0.5664812 -0.292681,1.1161198 -0.11027,0.3321152 -0.22054,0.6642304 -0.36359,1.0950744 -0.171443,0.4234675 -0.342886,0.846935 -0.433004,1.0695292 -0.115004,0.2388073 -0.230007,0.4776146 -0.50064,1.039589 -0.21609,0.3836904 -0.432181,0.7673807 -0.566218,1.005377 -0.132906,0.2041794 -0.265812,0.4083587 -0.629469,0.9670338 -0.15924,0.213367 -0.31848,0.426734 -0.690134,0.924716 -0.164421,0.193139 -0.328842,0.386277 -0.747963,0.8786 -0.248606,0.256707 -0.497212,0.513413 -0.802718,0.828872 -0.323386,0.293691 -0.646772,0.587382 -0.854174,0.775739 -0.30035,0.239521 -0.600699,0.479042 -0.902122,0.719418 -0.376371,0.262541 -0.752743,0.525081 -0.946361,0.660141 -0.26214,0.158911 -0.52428,0.317821 -0.986713,0.598151 -0.309446,0.161438 -0.618892,0.322875 -1.023008,0.533703 -0.310819,0.13759 -0.621638,0.27518 -1.055101,0.467062 -0.244004,0.0898 -0.488008,0.179591 -1.082859,0.398501 -0.43233,0.128314 -0.86466,0.256627 -1.106165,0.328305 -0.335067,0.07648 -0.670135,0.152953 -1.124927,0.256757 -0.382006,0.06176 -0.764012,0.123519 -1.139067,0.184155 -0.367956,0.0355 -0.735912,0.07099 -1.148525,0.110797 -0.281354,0.009 -0.562709,0.01805 -1.153263,0.03698 0,0 0,0 0,0 -7.3999082,0 -14.7998158,0 -22.300004,0 -0.318965,-0.01023 -0.63793,-0.02046 -1.153263,-0.03698 -0.399003,-0.03849 -0.798006,-0.07698 -1.148525,-0.110797 -0.362344,-0.05858 -0.724687,-0.117161 -1.139067,-0.184155 -0.339896,-0.07758 -0.679792,-0.155158 -1.124927,-0.256757 -0.377368,-0.112001 -0.754737,-0.224002 -1.106165,-0.328305 -0.378596,-0.139326 -0.757191,-0.278653 -1.082859,-0.398501 -0.300807,-0.133159 -0.601614,-0.266317 -1.055101,-0.467062 -0.305369,-0.159311 -0.610738,-0.318622 -1.023008,-0.533703 -0.321439,-0.194858 -0.642878,-0.389716 -0.986713,-0.598151 -0.375281,-0.26178 -0.750562,-0.52356 -0.946361,-0.660141 -0.235716,-0.187977 -0.471432,-0.375954 -0.902122,-0.719418 -0.3065,-0.278355 -0.612999,-0.55671 -0.854174,-0.775739 -0.22014,-0.227312 -0.440279,-0.454624 -0.802718,-0.828872 -0.250445,-0.294186 -0.500889,-0.588372 -0.747963,-0.8786 -0.177325,-0.237599 -0.35465,-0.475199 -0.690134,-0.924716 -0.145276,-0.223182 -0.290551,-0.4463643 -0.629469,-0.9670338 -0.189997,-0.3373587 -0.379994,-0.6747174 -0.566218,-1.005377 -0.145455,-0.302041 -0.290911,-0.604082 -0.50064,-1.039589 -0.13716,-0.3387891 -0.274321,-0.6775781 -0.433004,-1.0695292 -0.1058,-0.3186539 -0.211601,-0.6373078 -0.36359,-1.0950744 -0.07464,-0.2846393 -0.149282,-0.5692786 -0.292681,-1.1161198 -0.07346,-0.377221 -0.146928,-0.7544419 -0.22057,-1.1325787 -0.03904,-0.3027587 -0.07807,-0.6055174 -0.147552,-1.1443836 -0.02619,-0.4079286 -0.05238,-0.81585724 -0.07393,-1.1514861 0,-0.33639048 0,-0.67278096 0,-1.1538568 0.02213,-0.34464188 0.04425,-0.6892838 0.07393,-1.1514861 0.04709,-0.3651966 0.09417,-0.7303932 0.147552,-1.1443836 0.0633,-0.3250398 0.126603,-0.6500795 0.22057,-1.1325787 0.102491,-0.3908441 0.204983,-0.7816882 0.292681,-1.1161198 0.120913,-0.3641706 0.241826,-0.7283413 0.36359,-1.0950744 0.09113,-0.2250849 0.182253,-0.4501698 0.433004,-1.0695292 0.11247,-0.2335453 0.224939,-0.4670906 0.50064,-1.039589 0.21934,-0.389461 0.438681,-0.778922 0.566218,-1.005377 0.233284,-0.3583879 0.466569,-0.7167758 0.629469,-0.9670338 0.248191,-0.332553 0.496381,-0.665106 0.690134,-0.924716 0.158315,-0.185967 0.31663,-0.371933 0.747963,-0.8786 0.265842,-0.274504 0.531684,-0.549008 0.802718,-0.828872 0.212609,-0.193086 0.425218,-0.386172 0.854174,-0.775739 0.255328,-0.203617 0.510655,-0.407234 0.902122,-0.719418 0.36222,-0.25267 0.724441,-0.505339 0.946361,-0.660141 0.34973,-0.212008 0.69946,-0.424017 0.986713,-0.598151 0.208468,-0.108758 0.416936,-0.217515 1.023008,-0.533703 0.334774,-0.148194 0.669548,-0.296389 1.055101,-0.467062 0.268096,-0.09866 0.536192,-0.197323 1.082859,-0.398501 0.245559,-0.07288 0.491118,-0.145762 1.106165,-0.328305 0.36565,-0.08346 0.7313,-0.166914 1.124927,-0.256757 0.325389,-0.05261 0.650778,-0.105213 1.139067,-0.184155 0.39128,-0.03775 0.782561,-0.07549 1.148525,-0.110797 0.377497,-0.01211 0.754994,-0.02421 1.153263,-0.03698 0,0 0,0 0,0"
+                 stroke="none"
+                 stroke-width="0"
+                 fill="#111113"
+                 id="path50" />
+              <path
+                 d="m -11.150002,-18 c 7.8432994,0 15.6865983,0 22.300004,0 m -22.300004,0 c 7.5466342,0 15.093268,0 22.300004,0 m 0,0 c 0,0 0,0 0,0 m 0,0 c 0,0 0,0 0,0 m 0,0 c 0.253674,0.0081 0.507349,0.01627 1.153263,0.03698 M 11.150002,-18 c 0.33324,0.01069 0.66648,0.02137 1.153263,0.03698 m 0,0 c 0.379655,0.03663 0.759309,0.07325 1.148525,0.110797 m -1.148525,-0.110797 c 0.317095,0.03059 0.634189,0.06118 1.148525,0.110797 m 0,0 c 0.441296,0.07134 0.882592,0.14269 1.139067,0.184155 M 13.45179,-17.85222 c 0.246846,0.03991 0.493691,0.07982 1.139067,0.184155 m 0,0 c 0.385635,0.08802 0.77127,0.176037 1.124927,0.256757 m -1.124927,-0.256757 c 0.321866,0.07346 0.643731,0.146928 1.124927,0.256757 m 0,0 c 0.24572,0.07293 0.491441,0.145857 1.106165,0.328305 m -1.106165,-0.328305 c 0.3972,0.117887 0.794401,0.235774 1.106165,0.328305 m 0,0 c 0.267018,0.09827 0.534036,0.19653 1.082859,0.398501 m -1.082859,-0.398501 c 0.30848,0.113523 0.61696,0.227046 1.082859,0.398501 m 0,0 c 0.230576,0.10207 0.461153,0.204139 1.055101,0.467062 m -1.055101,-0.467062 c 0.420381,0.186091 0.840763,0.372181 1.055101,0.467062 m 0,0 c 0.358848,0.187211 0.717696,0.374422 1.023008,0.533703 m -1.023008,-0.533703 c 0.389314,0.203105 0.778627,0.40621 1.023008,0.533703 m 0,0 c 0.294032,0.178244 0.588064,0.356488 0.986713,0.598151 m -0.986713,-0.598151 c 0.248782,0.150813 0.497563,0.301626 0.986713,0.598151 m 0,0 c 0.290241,0.20246 0.580483,0.40492 0.946361,0.660141 m -0.946361,-0.660141 c 0.377067,0.263026 0.754135,0.526052 0.946361,0.660141 m 0,0 c 0.333607,0.266042 0.667214,0.532085 0.902122,0.719418 m -0.902122,-0.719418 c 0.233369,0.186105 0.466738,0.372211 0.902122,0.719418 m 0,0 c 0.317769,0.288589 0.635538,0.577179 0.854174,0.775739 m -0.854174,-0.775739 c 0.300494,0.272901 0.600988,0.545802 0.854174,0.775739 m 0,0 c 0.297382,0.307071 0.594764,0.614142 0.802718,0.828872 m -0.802718,-0.828872 c 0.278876,0.287962 0.557753,0.575925 0.802718,0.828872 m 0,0 c 0.156054,0.183309 0.312107,0.366618 0.747963,0.8786 m -0.747963,-0.8786 c 0.202565,0.237944 0.40513,0.475888 0.747963,0.8786 m 0,0 c 0.274187,0.367385 0.548373,0.734769 0.690134,0.924716 m -0.690134,-0.924716 c 0.246852,0.330759 0.493704,0.661518 0.690134,0.924716 m 0,0 c 0.164138,0.252161 0.328277,0.5043214 0.629469,0.9670338 M 25.913102,-10.2981 c 0.196172,0.3013726 0.392344,0.602745 0.629469,0.9670338 m 0,0 c 0.174668,0.310141 0.349337,0.620282 0.566218,1.005377 m -0.566218,-1.005377 c 0.162961,0.2893536 0.325922,0.5787072 0.566218,1.005377 m 0,0 c 0.144798,0.3006751 0.289595,0.6013502 0.50064,1.039589 m -0.50064,-1.039589 c 0.19672,0.4084939 0.393441,0.8169878 0.50064,1.039589 m 0,0 c 0.09865,0.243659 0.197293,0.487318 0.433004,1.0695292 m -0.433004,-1.0695292 c 0.158482,0.3914532 0.316963,0.7829064 0.433004,1.0695292 m 0,0 c 0.0754,0.2270817 0.150793,0.4541633 0.36359,1.0950744 m -0.36359,-1.0950744 c 0.08024,0.2416676 0.160478,0.4833352 0.36359,1.0950744 m 0,0 c 0.113699,0.4335843 0.227398,0.8671686 0.292681,1.1161198 m -0.292681,-1.1161198 c 0.09729,0.3709952 0.194573,0.7419904 0.292681,1.1161198 m 0,0 c 0.05987,0.3074399 0.119748,0.6148798 0.22057,1.1325787 m -0.22057,-1.1325787 c 0.081,0.4159211 0.162001,0.8318422 0.22057,1.1325787 m 0,0 c 0.04376,0.3393875 0.08752,0.6787751 0.147552,1.1443836 m -0.147552,-1.1443836 c 0.03149,0.244245 0.06298,0.48849 0.147552,1.1443836 m 0,0 c 0.01489,0.2318869 0.02978,0.4637737 0.07393,1.1514861 m -0.07393,-1.1514861 c 0.01507,0.2347467 0.03014,0.4694933 0.07393,1.1514861 m 0,0 c 0,0.39499615 0,0.7899923 0,1.1538568 m 0,-1.1538568 c 0,0.34636022 0,0.69272045 0,1.1538568 m 0,0 c -0.01699,0.26456839 -0.03397,0.5291368 -0.07393,1.1514861 m 0.07393,-1.1514861 c -0.01663,0.25903994 -0.03326,0.5180799 -0.07393,1.1514861 m 0,0 c -0.04251,0.3297038 -0.08502,0.6594076 -0.147552,1.1443836 m 0.147552,-1.1443836 c -0.05147,0.3991919 -0.102941,0.7983838 -0.147552,1.1443836 m 0,0 c -0.04753,0.2440729 -0.09507,0.4881457 -0.22057,1.1325787 m 0.22057,-1.1325787 c -0.05753,0.2953769 -0.11505,0.5907537 -0.22057,1.1325787 m 0,0 c -0.10727,0.4090656 -0.214539,0.8181313 -0.292681,1.1161198 m 0.292681,-1.1161198 c -0.06201,0.2364684 -0.124019,0.4729367 -0.292681,1.1161198 m 0,0 c -0.09484,0.2856461 -0.189682,0.5712922 -0.36359,1.0950744 m 0.36359,-1.0950744 c -0.08357,0.2517055 -0.167144,0.5034111 -0.36359,1.0950744 m 0,0 c -0.153605,0.3794069 -0.30721,0.7588138 -0.433004,1.0695292 M 28.042433,6.216571 c -0.103395,0.2553875 -0.20679,0.510775 -0.433004,1.0695292 m 0,0 c -0.136988,0.2844579 -0.273976,0.5689158 -0.50064,1.039589 m 0.50064,-1.039589 c -0.136876,0.2842264 -0.273753,0.5684527 -0.50064,1.039589 m 0,0 c -0.214221,0.3803706 -0.428441,0.7607412 -0.566218,1.005377 m 0.566218,-1.005377 c -0.218368,0.3877338 -0.436735,0.7754675 -0.566218,1.005377 m 0,0 C 26.368794,9.598035 26.195016,9.8650038 25.913102,10.2981 M 26.542571,9.3310662 C 26.401355,9.5480116 26.26014,9.7649571 25.913102,10.2981 m 0,0 c -0.172858,0.231614 -0.345717,0.463229 -0.690134,0.924716 M 25.913102,10.2981 c -0.257578,0.345131 -0.515156,0.690262 -0.690134,0.924716 m 0,0 c -0.184976,0.217284 -0.369952,0.434568 -0.747963,0.8786 m 0.747963,-0.8786 c -0.195402,0.229531 -0.390805,0.459062 -0.747963,0.8786 m 0,0 c -0.314031,0.324263 -0.628063,0.648527 -0.802718,0.828872 m 0.802718,-0.828872 c -0.254252,0.262536 -0.508504,0.525073 -0.802718,0.828872 m 0,0 c -0.227814,0.206895 -0.455629,0.41379 -0.854174,0.775739 m 0.854174,-0.775739 c -0.174978,0.158911 -0.349956,0.317822 -0.854174,0.775739 m 0,0 c -0.264301,0.210773 -0.528601,0.421545 -0.902122,0.719418 m 0.902122,-0.719418 c -0.222838,0.177707 -0.445675,0.355414 -0.902122,0.719418 m 0,0 c -0.210174,0.146608 -0.420347,0.293216 -0.946361,0.660141 m 0.946361,-0.660141 c -0.270654,0.188797 -0.541308,0.377593 -0.946361,0.660141 m 0,0 c -0.388262,0.235366 -0.776523,0.470732 -0.986713,0.598151 m 0.986713,-0.598151 c -0.238837,0.144784 -0.477673,0.289568 -0.986713,0.598151 m 0,0 c -0.348817,0.181978 -0.697635,0.363956 -1.023008,0.533703 m 1.023008,-0.533703 c -0.400184,0.208776 -0.800368,0.417552 -1.023008,0.533703 m 0,0 c -0.353883,0.156653 -0.707765,0.313306 -1.055101,0.467062 m 1.055101,-0.467062 c -0.373614,0.165387 -0.747227,0.330775 -1.055101,0.467062 m 0,0 c -0.307236,0.113065 -0.614471,0.22613 -1.082859,0.398501 m 1.082859,-0.398501 c -0.32473,0.119503 -0.64946,0.239007 -1.082859,0.398501 m 0,0 c -0.386067,0.114583 -0.772135,0.229166 -1.106165,0.328305 m 1.106165,-0.328305 c -0.351461,0.104312 -0.702922,0.208624 -1.106165,0.328305 m 0,0 c -0.22564,0.0515 -0.451281,0.103001 -1.124927,0.256757 m 1.124927,-0.256757 c -0.300859,0.06867 -0.601719,0.137338 -1.124927,0.256757 m 0,0 c -0.348872,0.0564 -0.697743,0.112805 -1.139067,0.184155 m 1.139067,-0.184155 c -0.404423,0.06538 -0.808846,0.130768 -1.139067,0.184155 m 0,0 c -0.454135,0.04381 -0.90827,0.08762 -1.148525,0.110797 M 13.45179,17.85222 c -0.288708,0.02785 -0.577417,0.0557 -1.148525,0.110797 m 0,0 C 11.939498,17.974682 11.575731,17.986348 11.150002,18 m 1.153263,-0.03698 C 11.909684,17.975638 11.516102,17.98826 11.150002,18 m 0,0 c 0,0 0,0 0,0 m 0,0 c 0,0 0,0 0,0 m 0,0 c -6.7403802,0 -13.4807599,0 -22.300004,0 m 22.300004,0 c -5.222175,0 -10.44434954,0 -22.300004,0 m 0,0 c -0.375719,-0.01205 -0.751438,-0.0241 -1.153263,-0.03698 M -11.150002,18 c -0.268168,-0.0086 -0.536337,-0.0172 -1.153263,-0.03698 m 0,0 c -0.341109,-0.03291 -0.682217,-0.06581 -1.148525,-0.110797 m 1.148525,0.110797 c -0.328583,-0.0317 -0.657166,-0.0634 -1.148525,-0.110797 m 0,0 c -0.247917,-0.04008 -0.495833,-0.08016 -1.139067,-0.184155 m 1.139067,0.184155 c -0.347013,-0.0561 -0.694026,-0.112204 -1.139067,-0.184155 m 0,0 c -0.398176,-0.09088 -0.796352,-0.181762 -1.124927,-0.256757 m 1.124927,0.256757 c -0.335255,-0.07652 -0.67051,-0.15304 -1.124927,-0.256757 m 0,0 c -0.307111,-0.09115 -0.614222,-0.182298 -1.106165,-0.328305 m 1.106165,0.328305 c -0.307015,-0.09112 -0.61403,-0.182241 -1.106165,-0.328305 m 0,0 c -0.428801,-0.157802 -0.857602,-0.315605 -1.082859,-0.398501 m 1.082859,0.398501 c -0.368252,-0.135519 -0.736503,-0.271039 -1.082859,-0.398501 m 0,0 c -0.386836,-0.171242 -0.773673,-0.342483 -1.055101,-0.467062 m 1.055101,0.467062 c -0.308245,-0.136451 -0.61649,-0.272902 -1.055101,-0.467062 m 0,0 c -0.255489,-0.133289 -0.510978,-0.266577 -1.023008,-0.533703 m 1.023008,0.533703 c -0.365182,-0.190516 -0.730364,-0.381031 -1.023008,-0.533703 m 0,0 c -0.334939,-0.203042 -0.669877,-0.406084 -0.986713,-0.598151 m 0.986713,0.598151 c -0.25225,-0.152915 -0.504499,-0.30583 -0.986713,-0.598151 m 0,0 c -0.28585,-0.199397 -0.5717,-0.398793 -0.946361,-0.660141 m 0.946361,0.660141 c -0.360543,-0.251499 -0.721086,-0.502998 -0.946361,-0.660141 m 0,0 c -0.19328,-0.154135 -0.386559,-0.30827 -0.902122,-0.719418 m 0.902122,0.719418 c -0.284237,-0.226671 -0.568473,-0.453342 -0.902122,-0.719418 m 0,0 c -0.227768,-0.206853 -0.455536,-0.413705 -0.854174,-0.775739 m 0.854174,0.775739 c -0.300113,-0.272555 -0.600227,-0.54511 -0.854174,-0.775739 m 0,0 c -0.202289,-0.20888 -0.404578,-0.417759 -0.802718,-0.828872 m 0.802718,0.828872 c -0.217944,-0.225045 -0.435888,-0.45009 -0.802718,-0.828872 m 0,0 c -0.163714,-0.192307 -0.327427,-0.384614 -0.747963,-0.8786 m 0.747963,0.8786 c -0.251119,-0.294978 -0.502237,-0.589955 -0.747963,-0.8786 m 0,0 c -0.191415,-0.256478 -0.382829,-0.512956 -0.690134,-0.924716 m 0.690134,0.924716 c -0.214392,-0.287265 -0.428783,-0.57453 -0.690134,-0.924716 m 0,0 c -0.169283,-0.260064 -0.338566,-0.5201287 -0.629469,-0.9670338 m 0.629469,0.9670338 c -0.132302,-0.203251 -0.264603,-0.4065011 -0.629469,-0.9670338 m 0,0 c -0.175039,-0.3107994 -0.350078,-0.6215988 -0.566218,-1.005377 m 0.566218,1.005377 c -0.118453,-0.2103249 -0.236906,-0.4206498 -0.566218,-1.005377 m 0,0 c -0.151739,-0.3150882 -0.303477,-0.6301764 -0.50064,-1.039589 m 0.50064,1.039589 c -0.133699,-0.2776286 -0.267398,-0.5552572 -0.50064,-1.039589 m 0,0 C -27.718577,7.016501 -27.827726,6.7469017 -28.042433,6.216571 m 0.433004,1.0695292 C -27.7154,7.0243488 -27.821371,6.7625975 -28.042433,6.216571 m 0,0 c -0.09582,-0.2885953 -0.191641,-0.5771905 -0.36359,-1.0950744 m 0.36359,1.0950744 c -0.116313,-0.3503152 -0.232625,-0.7006304 -0.36359,-1.0950744 m 0,0 c -0.106939,-0.4078062 -0.213879,-0.8156123 -0.292681,-1.1161198 m 0.292681,1.1161198 c -0.112863,-0.4303949 -0.225726,-0.8607898 -0.292681,-1.1161198 m 0,0 c -0.06663,-0.3421508 -0.133268,-0.6843017 -0.22057,-1.1325787 m 0.22057,1.1325787 c -0.04801,-0.246514 -0.09602,-0.493028 -0.22057,-1.1325787 m 0,0 c -0.0368,-0.2854206 -0.0736,-0.5708412 -0.147552,-1.1443836 m 0.147552,1.1443836 c -0.03506,-0.2719108 -0.07012,-0.5438217 -0.147552,-1.1443836 m 0,0 c -0.02017,-0.3141472 -0.04034,-0.6282944 -0.07393,-1.1514861 m 0.07393,1.1514861 c -0.01782,-0.2775801 -0.03564,-0.5551601 -0.07393,-1.1514861 m 0,0 c 0,-0.32423001 0,-0.64846002 0,-1.1538568 m 0,1.1538568 c 0,-0.38540934 0,-0.77081867 0,-1.1538568 m 0,0 c 0.0182,-0.28349797 0.0364,-0.5669959 0.07393,-1.1514861 m -0.07393,1.1514861 c 0.01569,-0.24440924 0.03138,-0.4888185 0.07393,-1.1514861 m 0,0 c 0.0541,-0.4195629 0.108194,-0.8391258 0.147552,-1.1443836 m -0.147552,1.1443836 c 0.03197,-0.2479624 0.06394,-0.4959248 0.147552,-1.1443836 m 0,0 c 0.06636,-0.3407626 0.132727,-0.6815251 0.22057,-1.1325787 m -0.22057,1.1325787 c 0.05766,-0.296067 0.115318,-0.5921339 0.22057,-1.1325787 m 0,0 c 0.105569,-0.4025814 0.211139,-0.8051629 0.292681,-1.1161198 m -0.292681,1.1161198 c 0.11181,-0.4263787 0.223619,-0.8527575 0.292681,-1.1161198 m 0,0 c 0.0847,-0.2550908 0.169392,-0.5101815 0.36359,-1.0950744 m -0.36359,1.0950744 c 0.140783,-0.4240159 0.281566,-0.8480319 0.36359,-1.0950744 m 0,0 c 0.148199,-0.3660558 0.296399,-0.7321116 0.433004,-1.0695292 m -0.433004,1.0695292 c 0.104383,-0.2578284 0.208766,-0.5156567 0.433004,-1.0695292 m 0,0 c 0.142097,-0.2950666 0.284193,-0.5901333 0.50064,-1.039589 m -0.50064,1.039589 c 0.150318,-0.3121373 0.300635,-0.6242746 0.50064,-1.039589 m 0,0 c 0.161081,-0.2860165 0.322163,-0.572033 0.566218,-1.005377 m -0.566218,1.005377 c 0.188868,-0.3353538 0.377735,-0.6707075 0.566218,-1.005377 m 0,0 c 0.241838,-0.3715283 0.483676,-0.7430568 0.629469,-0.9670338 m -0.629469,0.9670338 c 0.159385,-0.244859 0.318771,-0.4897179 0.629469,-0.9670338 m 0,0 c 0.164912,-0.220968 0.329825,-0.441935 0.690134,-0.924716 m -0.690134,0.924716 c 0.20317,-0.272229 0.40634,-0.544459 0.690134,-0.924716 m 0,0 c 0.276431,-0.324712 0.552862,-0.649424 0.747963,-0.8786 m -0.747963,0.8786 c 0.177984,-0.20907 0.355968,-0.418141 0.747963,-0.8786 m 0,0 c 0.267962,-0.276693 0.535924,-0.553387 0.802718,-0.828872 m -0.802718,0.828872 c 0.216405,-0.223457 0.432811,-0.446913 0.802718,-0.828872 m 0,0 c 0.304577,-0.27661 0.609155,-0.553219 0.854174,-0.775739 m -0.854174,0.775739 c 0.293461,-0.266514 0.586923,-0.533029 0.854174,-0.775739 m 0,0 c 0.308954,-0.246383 0.617908,-0.492765 0.902122,-0.719418 m -0.902122,0.719418 c 0.260017,-0.207357 0.520034,-0.414714 0.902122,-0.719418 m 0,0 c 0.297834,-0.207756 0.595668,-0.415512 0.946361,-0.660141 m -0.946361,0.660141 c 0.238675,-0.16649 0.477351,-0.33298 0.946361,-0.660141 m 0,0 c 0.206498,-0.12518 0.412995,-0.25036 0.986713,-0.598151 m -0.986713,0.598151 c 0.246748,-0.14958 0.493495,-0.29916 0.986713,-0.598151 m 0,0 c 0.239184,-0.124782 0.478368,-0.249564 1.023008,-0.533703 m -1.023008,0.533703 c 0.380202,-0.198351 0.760404,-0.396702 1.023008,-0.533703 m 0,0 c 0.234831,-0.103952 0.469662,-0.207905 1.055101,-0.467062 m -1.055101,0.467062 c 0.251698,-0.111419 0.503397,-0.222838 1.055101,-0.467062 m 0,0 c 0.382074,-0.140606 0.764148,-0.281213 1.082859,-0.398501 m -1.082859,0.398501 c 0.330927,-0.121784 0.661854,-0.243568 1.082859,-0.398501 m 0,0 c 0.357004,-0.105957 0.714008,-0.211914 1.106165,-0.328305 m -1.106165,0.328305 c 0.276563,-0.08208 0.553127,-0.164166 1.106165,-0.328305 m 0,0 c 0.254273,-0.05804 0.508545,-0.116072 1.124927,-0.256757 m -1.124927,0.256757 c 0.26755,-0.06107 0.5351,-0.122133 1.124927,-0.256757 m 0,0 c 0.236288,-0.0382 0.472575,-0.0764 1.139067,-0.184155 m -1.139067,0.184155 c 0.400935,-0.06482 0.801871,-0.12964 1.139067,-0.184155 m 0,0 c 0.366232,-0.03533 0.732465,-0.07066 1.148525,-0.110797 m -1.148525,0.110797 c 0.353903,-0.03414 0.707805,-0.06828 1.148525,-0.110797 m 0,0 c 0.408729,-0.01311 0.817458,-0.02621 1.153263,-0.03698 m -1.153263,0.03698 c 0.457649,-0.01468 0.915298,-0.02935 1.153263,-0.03698 m 0,0 c 0,0 0,0 0,0 m 0,0 c 0,0 0,0 0,0"
+                 stroke="#FFFFFF"
+                 stroke-width="1.3"
+                 fill="none"
+                 stroke-dasharray="none"
+                 id="path51" />
+            </g>
+            <g
+               class="label"
+               transform="translate(-17.150002,-10.5)"
+               id="g52">
+              <rect
+                 id="rect51"
+                 width="0"
+                 height="0"
+                 x="0"
+                 y="0" />
+              <foreignObject
+                 width="34.30000305175781"
+                 height="21">
+                <xhtml:div
+                   style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;">
+                  <xhtml:span
+                     class="nodeLabel">
+                    <xhtml:p>Sig B</xhtml:p>
+                  </xhtml:span>
+                </xhtml:div>
+              </foreignObject>
+            </g>
+          </g>
+          <g
+             class="node default"
+             id="graph-15158-flowchart-HA-7"
+             data-look="classic"
+             transform="translate(287.03751,412.6)">
+            <circle
+               class="basic label-container"
+               r="30.599998"
+               cx="0"
+               cy="0"
+               id="circle52" />
+            <g
+               class="label"
+               transform="translate(-23.099998,-10.5)"
+               id="g53">
+              <rect
+                 id="rect52"
+                 width="0"
+                 height="0"
+                 x="0"
+                 y="0" />
+              <foreignObject
+                 width="46.19999694824219"
+                 height="21">
+                <xhtml:div
+                   style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;">
+                  <xhtml:span
+                     class="nodeLabel">
+                    <xhtml:p>Hash 0</xhtml:p>
+                  </xhtml:span>
+                </xhtml:div>
+              </foreignObject>
+            </g>
+          </g>
+          <g
+             class="node default"
+             id="graph-15158-flowchart-HB-9"
+             data-look="classic"
+             transform="translate(287.03751,853.8)">
+            <circle
+               class="basic label-container"
+               r="30.599998"
+               cx="0"
+               cy="0"
+               id="circle53" />
+            <g
+               class="label"
+               transform="translate(-23.099998,-10.5)"
+               id="g54">
+              <rect
+                 id="rect53"
+                 width="0"
+                 height="0"
+                 x="0"
+                 y="0" />
+              <foreignObject
+                 width="46.19999694824219"
+                 height="21">
+                <xhtml:div
+                   style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;">
+                  <xhtml:span
+                     class="nodeLabel">
+                    <xhtml:p>Hash 1</xhtml:p>
+                  </xhtml:span>
+                </xhtml:div>
+              </foreignObject>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

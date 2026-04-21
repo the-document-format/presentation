@@ -1,0 +1,27 @@
+sequenceDiagram
+    participant C as Caller
+    participant R as TDFReader
+    participant Seg as Pages Segment
+    participant PgS as Page Store
+    participant IS as Item Store
+    participant B as Backend
+    participant DS as Data Store
+
+    C->>+R: iter_page_items(40)
+    R->>Seg: seek pages_offset + 40 * entry_size
+    Seg-->>R: page entry
+    R->>+PgS: get ItemPointer for page 40
+    PgS-->>-R: ItemPointer (PointerRange)
+    R->>+IS: iter_rec(pointer)
+    IS->>+B: iter_item_children_rec(pointer)
+    Note over B: recursively follows refs,<br/>reduces uniques at each hop
+    B-->>-IS: (ItemPrimitive, reduced ItemUnique) pairs
+    IS-->>-R: iterator
+    R-->>-C: Iterator<(ItemPrimitive, ItemUnique)>
+
+    loop for each primitive with a Handle
+        C->>+R: deref_handle(handle)
+        R->>+DS: get(handle)
+        DS-->>-R: DataPrimitive
+        R-->>-C: DataPrimitive (font / image bytes)
+    end

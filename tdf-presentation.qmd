@@ -7,6 +7,10 @@ format:
     fontsize: 28px
 ---
 
+# TDF!
+
+![](./logo_small_white.png)
+
 # What is TDF? {.scrollable}
 
 TDF is a **new static document format** built to be a better PDF.
@@ -18,29 +22,31 @@ TDF is designed from scratch to handle:
 - **Built-in easy signature support** -- append-only and verifiable
 - **Any storage backend for the file itself** -- binary blob, IPFS, JSON, SQL, whatever
 
-# How is it different from PDF? {.scrollable}
+# How is it different from PDF?
 
 PDF was designed in 1993 for print. Its storage model is fixed: one file, one byte layout, one way to read it.
 
-TDF separates *what* a document is from *where and how* it is stored:
+TDF separates *what* a document is from *where and how* it is stored
 
-| | PDF | TDF |
-|---|---|---|
-| Storage | Single **BYTESTREAM** | Swappable backends (**BYTESTREAM**, IPFS, JSON, SQL, ...) |
-| Deduplication | None | Identical primitives are automatically interned |
-| Signatures | Optional, bolted on | First-class append-only store with ordering guarantees |
-| Data loading | Eager | Lazy -- fonts and images load only when rendered |
-| Groups / nesting | Flat | Recursive pointer chains with inherited styling via tags |
+# How is it different from PDF?
+
+| -                | PDF                 | TDF                                                      |
+| ---------------- | ------------------- | -------------------------------------------------------- |
+| Storage          | Single Bytestream   | Swappable backends (Bytestream, IPFS, JSON, SQL, ...)    |
+| Deduplication    | None                | Identical primitives are automatically interned          |
+| Signatures       | Optional, bolted on | First-class append-only store with ordering guarantees   |
+| Data loading     | Eager               | Lazy -- fonts and images load only when rendered         |
+| Groups / nesting | Flat                | Recursive pointer chains with inherited styling via tags |
 
 # General file structure
 
 ## The Manifest
 
-| Segment | Contents |
-|---------|----------|
-| Header | Magic bytes, version number, checksum, segment offsets |
-| Meta | Title, document metadata, compression settings |
-| Pages | Fixed-size page entries — each one points into the page store |
+| Segment | Contents                                                      |
+| ------- | ------------------------------------------------------------- |
+| Header  | Magic bytes, version number, checksum, segment offsets        |
+| Meta    | Title, document metadata, compression settings                |
+| Pages   | Fixed-size page entries — each one points into the page store |
 
 <h3> What is a "pointer"? </h3>
 
@@ -48,14 +54,16 @@ A thing that references something in store, and a little bit of extra unique dat
 
 ## The "Store"s
 
-| Store | What it contains |
-|---|---|
-| Pages store | Page entries that point to a group of items, representing all of the stuff that shows up on a given page |
-| Item store | Document structure primitives (layout/text/image refs) and their pointer chains when interned |
-| Data store | Raw bytes for large assets like fonts and images, addressed in the Item Store via pointers |
+| Store           | What it contains                                                                                                          |
+| --------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| Pages store     | Page entries that point to a group of items, representing all of the stuff that shows up on a given page                  |
+| Item store      | Document structure primitives (layout/text/image refs) and their pointer chains when interned                             |
+| Data store      | Raw bytes for large assets like fonts and images, addressed in the Item Store via pointers                                |
 | Signature store | Append-only signature records for verifiable history and ordering of the entire TDF, including the signature store itself |
 
-<h3> Why are we using stores </h3>
+---
+
+### Why are we using stores
 
 - It's a DAG so so that we can have easy deduplication while maintaining performance
 - It allows for lazy loading of data by storing stuff across different stores
@@ -69,7 +77,7 @@ A thing that references something in store, and a little bit of extra unique dat
 ::: {.column width="55%"}
 We want to store a TDF as a:
 
-- **BYTESTREAM**
+- Bytestream
 - The nix store
 - Connected IPFS blobs
 - JSON
@@ -195,67 +203,40 @@ items (primitive, unique):
 :::
 ::::
 
+## LRU Cache
+
+We don't want to repeat reads from the underlying data source
+
+The backend implements a configurable-size LRU cache of items that have been deserialized
+
+The renderer is able to opt-out of cache the cache if it intends to cache the contents itself
+
+
 # Bonus Content
 
 ## Signatures
 
+
+::: {.columns}
+::: {.column}
+
 The signature store is **append-only**: you can only add to the end, never reorder or delete. Each signature hashes over everything before it — so when you verify signature N, you have a guarantee that all prior content existed at the time it was signed.
 
-```{mermaid}
-%%| fig-width: 4
-%%| fig-align: center
-graph LR
-  subgraph chain["append only →"]
-    I0["Visual Signature 1"] --> I1["Visual Signature 2"] --> SA(["Sig A"]) --> I2["Visual Signature 3"] --> I3["Visual Signature 4"] --> SB(["Sig B"])
-  end
-  I0 & I1 -.->|"hash 0"| SA
-  SA & I2 & I3 -.->|"hash 1"| SB
-```
+:::
+::: {.column}
 
-## Extra extras
+![Signature Diagram](./signatures.png)
 
-Tags
-
-- Flowing text and selecting text across pages
-- Accessibility features like alt text
-- Mention being able to easily manipulate a TDF whereas PDFs are hard to manipulate and you have to resave the entire thing
-- Chunked compression via the backend
+:::
+:::
 
 # All Together {.scrollable}
 
-*Wolf, Trevor & Mars and walk through reading a TDF from scratch*
+*Wolf, Trevor, & Mars and walk through reading a TDF from scratch*
 
-```{mermaid}
-sequenceDiagram
-    participant C as Caller
-    participant R as TDFReader
-    participant Seg as Pages Segment
-    participant PgS as Page Store
-    participant IS as Item Store
-    participant B as Backend
-    participant DS as Data Store
+![Reading a TDF](./demo.png)
 
-    C->>+R: iter_page_items(40)
-    R->>Seg: seek pages_offset + 40 * entry_size
-    Seg-->>R: page entry
-    R->>+PgS: get ItemPointer for page 40
-    PgS-->>-R: ItemPointer (PointerRange)
-    R->>+IS: iter_rec(pointer)
-    IS->>+B: iter_item_children_rec(pointer)
-    Note over B: recursively follows refs,<br/>reduces uniques at each hop
-    B-->>-IS: (ItemPrimitive, reduced ItemUnique) pairs
-    IS-->>-R: iterator
-    R-->>-C: Iterator<(ItemPrimitive, ItemUnique)>
-
-    loop for each primitive with a Handle
-        C->>+R: deref_handle(handle)
-        R->>+DS: get(handle)
-        DS-->>-R: DataPrimitive
-        R-->>-C: DataPrimitive (font / image bytes)
-    end
-```
-
-# Welcome to Olin 806
+# Welcome to Olin 803G
 
 ::: {layout="[[1,1],[1,1]]"}
 ![](https://shares.404wolf.com/tdf_whiteboard1.jpg)

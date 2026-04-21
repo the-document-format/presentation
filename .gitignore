@@ -2,3 +2,6 @@
 /_output
 /tdf-presentation_files/libs
 /tdf-presentation.html
+result
+out
+**/*.quarto_ipynb

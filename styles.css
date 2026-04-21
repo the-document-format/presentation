@@ -57,3 +57,17 @@ marquee {
       url('https://github.com/web-fonts/dejavu-sans/raw/refs/heads/master/fonts/dejavu-sans-webfont.woff') format('woff'),
       url('https://github.com/web-fonts/dejavu-sans/raw/refs/heads/master/fonts/dejavu-sans-webfont.ttf') format('trutype');
 }
+
+:root {
+  --mermaid-bg-color: #0000;
+  --mermaid-edge-color: #E5E5E5;
+  --mermaid-node-fg-color: #C9C9C9;
+  --mermaid-fg-color: #C9C9C9;
+  --mermaid-fg-color--lighter: #C9C9C9;
+  --mermaid-fg-color--lightest: #C9C9C9;
+  --mermaid-font-family: "Inter, Segoe UI, sans-serif";
+  --mermaid-label-bg-color: #0F0F11;
+  --mermaid-label-fg-color: #C9C9C9;
+  --mermaid-node-bg-color: #0F0F11;
+  --mermaid-node-fg-color: #C9C9C9;
+}

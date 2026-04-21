@@ -10,18 +10,18 @@ color:
 #   small: branding/logo-${COLOR}.svg
 #   medium: branding/logomark-uni-${COLOR}.svg
 #   large: branding/stacked-uni-${COLOR}.svg
-# typography:
-#   fonts:
-#     - family: DejaVu Sans
-#       source: file
-#       files:
-#         - path: fonts/DejaVuSansMono.ttf
-#         - path: fonts/DejaVuSansMono-Oblique.ttf
-#           style: italic
-#         - path: fonts/DejaVuSansMono-Bold.ttf
-#           weight: bold
-#         - path: fonts/DejaVuSansMono-BoldItalic.ttf
-#           style: italic
-#           weight: bold
-#   base: DejaVu Sans
-#   headings: DejaVu Sans
+typography:
+  fonts:
+    - family: DejaVu Sans Mono
+      source: file
+      files:
+        - path: ./DejaVuSansMono.ttf
+        - path: ./DejaVuSansMono-Oblique.ttf
+          style: italic
+        - path: ./DejaVuSansMono-Bold.ttf
+          weight: bold
+        - path: ./DejaVuSansMono-BoldOblique.ttf
+          style: italic
+          weight: bold
+  base: DejaVu Sans Mono
+  headings: DejaVu Sans Mono

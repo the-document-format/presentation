@@ -1,0 +1,6 @@
+graph TB
+    File["Document"] --> I0["Visual Signature 0"] --> I1["Visual Signature 1"] --> SA(["Sig A"]) --> I2["Visual Signature 2"] --> I3["Visual Signature 3"] --> SB(["Sig B"])
+    HA((Hash 0)) -.-> SA
+    HB((Hash 1)) -.-> SB
+    File & I0 & I1 -.->|"rolling"| HA
+    SA & I2 & I3 -.->|"rolling"| HB
